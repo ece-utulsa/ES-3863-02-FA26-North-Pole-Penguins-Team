@@ -1,0 +1,9 @@
+# Ignore FreeCAD backup files
+*.FCBak
+
+# Ignore extra TEXstudio files
+*.aux
+*.log
+*.out
+*.gz
+*.toc
