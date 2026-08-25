@@ -1,0 +1,16 @@
+Team Name: Random Penguins
+Team Lead: Nadia Pavlov
+Colors: orange and white
+Symbol: penguin
+Githubs:
+- mouse2024
+- nrboeck-bit
+- etciv
+- weepingcamel123
+
+
+Power to fly it
+Computer to get optitrack and make decisions
+Six props
+Acelerometer, gyroscope, altimeter?
+Electromagnets or moving magnet with fabric?
