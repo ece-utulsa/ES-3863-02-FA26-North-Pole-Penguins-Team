@@ -8,9 +8,14 @@ Githubs:
 - etciv
 - weepingcamel123
 
-
-Power to fly it
-Computer to get optitrack and make decisions
-Six props
-Acelerometer, gyroscope, altimeter?
-Electromagnets or moving magnet with fabric?
+Components:
+- Power to fly it
+- Computer to get optitrack and make decisions (arduino?) (pi?)
+- Flight controller
+- Six props
+- Accelerometer, gyroscope, (altimeter)
+- Servos
+- Electromagnets or moving magnet with fabric?
+    - permanent magnet
+    - fabric
+    - 4 servos
