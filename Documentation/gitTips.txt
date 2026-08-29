@@ -1,0 +1,7 @@
+To pull changes:
+ git pull
+
+Tu push changes:
+git add .
+git commit -m "your message"
+git push
