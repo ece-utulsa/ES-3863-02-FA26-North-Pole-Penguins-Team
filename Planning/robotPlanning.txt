@@ -19,3 +19,7 @@ Components:
     - permanent magnet
     - fabric
     - 4 servos
+
+
+Pixhawk 6c:
+- https://docs.holybro.com/autopilot/pixhawk-6c/sample-wiring-diagram
