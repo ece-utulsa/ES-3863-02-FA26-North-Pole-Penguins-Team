@@ -1,0 +1,5 @@
+08/31/2026
+- Nick set up Raspberry Pi wifi
+- Andrew made marker holder in FreeCAD
+- Ethan researched setting up PixHawk and motors
+- Nadia research setting up accelerometer/gyroscope with Raspberry Pi, working with PixHawk
