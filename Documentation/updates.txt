@@ -1,7 +1,8 @@
 09/06/2026
 - Nick measured all components to start modelling
 - Nadia modelled base plate
-- Ethan and Andrew went to pool for supplies to get the flight controller working
+- Ethan and Andrew went to pool for supplies to get the flight controller working, the flight controller did end up working and we got extra supplies such as Li-po's, extra raspberry pi, and raspberry pi camera
+- We have an issue with the PDB connectors needing to be directly soldered which is not gonna work, so we may need a new PDB that has connectors we can find, the pool does have another PDB and connectors are there so that could be a substitute if not we need to hard solder or buy a new PDB and connectors. 
 
 08/31/2026
 - Nick set up Raspberry Pi wifi
