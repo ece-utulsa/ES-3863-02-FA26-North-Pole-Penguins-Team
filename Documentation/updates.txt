@@ -1,3 +1,8 @@
+09/06/2026
+- Nick measured all components to start modelling
+- Nadia modelled base plate
+- Ethan and Andrew went to pool for supplies to get the flight controller working
+
 08/31/2026
 - Nick set up Raspberry Pi wifi
 - Andrew made marker holder in FreeCAD
