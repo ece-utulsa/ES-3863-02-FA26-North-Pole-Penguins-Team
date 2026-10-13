@@ -27,10 +27,10 @@
 | `BATT_MONITOR` | 4 | Analog power module (reboot after setting) |
 | `BATT_VOLT_MULT` / `BATT_AMP_PERVLT` | 18.18 / 36.36 | PM02 scaling; adjust voltage against a multimeter |
 
-## Problems we hit
+## Problems
 
 - **Wrong firmware.** It came with `Pixhawk6C-bdshot`. Reflashed to plain `Pixhawk6C` (Setup > Install Firmware).
-- **Slow ESC beep (about 1/s) = no signal.** Causes for us: the wrong firmware, the safety switch, and a bad channel.
+- **Slow ESC beep (about 1/s) = no signal.** Causes: the wrong firmware, the safety switch, and a bad channel.
 - **Motor 1 dead, others fine.** Found by swapping the ESC 1 and ESC 2 plugs on the breakout to see whether the fault followed the ESC or stayed on the output. Fixed. If an output ever dies, move the ESC to a spare output and reassign `SERVOx_FUNCTION`.
 - **"PreArm: Logging failed."** Needs a FAT32 microSD card (32 GB or smaller) in the 6C.
 - **Battery reads 0 V.** Set up the battery monitor and reboot.
