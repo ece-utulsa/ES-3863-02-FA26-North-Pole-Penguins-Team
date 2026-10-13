@@ -1,6 +1,6 @@
 # Quad Build Notes
 
-**Setup:** Pixhawk 6C, 4x Hobbywing XRotor Pro 40A, 4x T-Motor, 4S LiPo, FrSky X8R + Taranis Q X7. ArduCopter 4.7.1, Mission Planner. No OptiTrackyet.
+**Setup:** Pixhawk 6C, 4x Hobbywing XRotor Pro 40A, 4x T-Motor, 4S LiPo, FrSky X8R + Taranis Q X7. ArduCopter 4.7.1, Mission Planner. No OptiTrack yet.
 
 ## Status
 
