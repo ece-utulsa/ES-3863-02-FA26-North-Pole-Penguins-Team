@@ -66,5 +66,4 @@ CH7 mix: one line, source L1, weight 100, trim off, no switch.
 - [ ] Accel and compass calibration
 - [ ] Radio failsafe: QX7 set to No pulses, ArduPilot action Land
 - [ ] Range check (about 30 m)
-- [ ] Add GPS, then Loiter and RTL
 - [ ] Check motor directions and props before first flight
