@@ -1,69 +1,88 @@
-# Quad Build Notes
+# Quad Build Log
 
-**Setup:** Pixhawk 6C, 4x Hobbywing XRotor Pro 40A, 4x T-Motor, 4S LiPo, FrSky X8R + Taranis Q X7. ArduCopter 4.7.1, Mission Planner. No OptiTrack yet.
+Pixhawk 6C running ArduCopter 4.7.1, configured in Mission Planner. Four Hobbywing XRotor Pro 40A ESCs driving T-Motor AS2814 900KV long-shaft motors with Yunatech 9" props on a 4S 5200 mAh LiPo. Power distribution through a Matek PDB-HEX, with a Holybro PM02 supplying the flight controller. FrSky X8R receiver and Taranis Q X7 transmitter. No GPS; OptiTrack is planned for positioning. All-up weight is 1.5 kg.
 
-## Status
+Related: `motor-spin-troubleshooting.md`
 
-- ESCs calibrated, all four motors spin in Motor Test.
-- X8R bound to the QX7, SBUS into the 6C RC IN.
-- Radio set to Mode 2 (throttle left).
-- Two-stage arm switch set up on the QX7.
+## Timeline
 
-## Wiring
+### Oct 12: ESC calibration and no-signal tone
+- ESC calibration through Mission Planner produced a slow repeating tone (about 1 Hz) from the ESCs, indicating no valid throttle signal.
+- Firmware target was `Pixhawk6C-bdshot`, which is for bidirectional DShot ESCs. Reflashed to `Pixhawk6C`.
+- No GPS module means no hardware safety switch. Set `BRD_SAFETY_DEFLT = 0`.
+- Servo Output then showed Motor1 to Motor4 at 1000 µs, confirming the configuration.
+- Motor Test drove motors 2 to 4; motor 1 still gave the no-signal tone. Isolated by swapping connectors at the breakout board and resolved.
+- Cleared "PreArm: Logging failed" by installing a FAT32 microSD card.
+- Configured the battery monitor for the PM02, which had been reading 0 V.
 
-- Breakout board PWM IN goes to the 6C **I/O PWM OUT** port (not FMU).
-- ESCs 1 to 4 go on breakout outputs 1 to 4. White = signal, black = ground. The ESCs are opto, so the ground pin must be connected.
-- X8R SBUS port goes to 6C RC IN.
+### Oct 13: Radio setup and arm switch
+- Q X7 set to Mode 2. Gimbal centering spring and friction strap moved to match.
+- X8R bound in D16 with Ch1-8 telemetry on. SBUS to 6C RC IN. Receiver failsafe set to No pulses.
+- Kept minimum stick as zero throttle. A spring-centered throttle in Alt Hold is planned instead.
+- Two-stage arm switch: SF enables, holding SH for 1.5 s arms, SF off disarms immediately.
 
-## Key parameters
+### Oct 13: OptiTrack plan
+- Motive streams pose over NatNet to a bridge script, which sends `VISION_POSITION_ESTIMATE` to the 6C.
+- Bridge to run on a companion computer connected to TELEM2 rather than over a telemetry radio.
+- No OptiTrack camera on the vehicle. Targets will carry markers and be tracked within the capture volume.
 
-| Parameter | Value | Why |
+### Oct 13: Overcurrent event during testing
+- The vehicle flipped and broke a prop. The PDB connector fed through the PM02 overheated and the solder melted.
+- The PM02's XT60 and 12 AWG leads are rated 30 A continuous and 60 A burst. Inverted, the motors drove into stalled props and exceeded that rating.
+- Mitigations: `MOT_BAT_CURR_MAX = 55` until the power path is upgraded, `FS_CRASH_CHECK = 1`, and disarm with SF immediately on any flip.
+- Selected the Matek PDB-HEX (140 A continuous) to carry motor current, leaving the PM02 to power the flight controller only.
+
+### Oct 13: Propulsion, frame and endurance review
+- Estimates at 1.5 kg on 9" props: 5 to 6 kg total thrust, 1.0 to 1.5 kg payload, 50 to 60 km/h top speed, 15 to 18 min hover on 5200 mAh.
+- Staying with 9" 2-blade props at 4.3 to 4.5" pitch. APC 9x4.5MR is a better-balanced option.
+- A 330 mm frame cannot clear 9" props. S500-class (500 mm) or Holybro X500 V2 frames fit.
+- A 4S2P Li-ion pack would give the largest flight time increase.
+- A separate race build is planned: 5" stretched-X frame, 2207 motors, 4-in-1 ESC.
+
+### Week of Oct 26: Power path upgrade
+- Installed the Matek PDB-HEX to carry motor current, replacing the PM02-fed PDB connector damaged on Oct 13.
+
+### Nov 2: First flight after tuning
+- The vehicle took off after tuning.
+- Not all motors spun up together, which led to the Nov 3 troubleshooting.
+- Compiled all parameter and radio changes into a reference document, each marked Set, Recommended, or Planned.
+
+### Nov 3: Motor spin-up troubleshooting
+- Damage from the overcurrent event ruled out. All damaged components replaced with spares.
+- Confirmed the hardware safety switch is disabled (`BRD_SAFETY_DEFLT = 0`, then reboot).
+- Wrote `motor-spin-troubleshooting.md`.
+
+## Current configuration
+
+### Wiring
+- Breakout board PWM IN to 6C I/O PWM OUT, not FMU. ESCs 1 to 4 on outputs 1 to 4, white on signal and black on ground.
+- X8R SBUS to 6C RC IN. PM02 on POWER1 for flight controller power.
+- Battery to PDB-HEX. ESCs powered from the PDB-HEX pads.
+
+### Key parameters
+| Parameter | Value | Purpose |
 |---|---|---|
-| `MOT_PWM_TYPE` | 0 | Normal PWM (ESCs don't support DShot) |
-| `MOT_PWM_MIN` / `MAX` | 1000 / 2000 | ESC range |
-| `BRD_SAFETY_DEFLT` | 0 | No GPS means no safety button |
+| `MOT_PWM_TYPE` | 0 | Normal PWM |
+| `MOT_PWM_MIN` / `MAX` | 1000 / 2000 | ESC throttle range |
+| `BRD_SAFETY_DEFLT` | 0 | No hardware safety switch |
 | `SERVO1-4_FUNCTION` | 33-36 | Motor1 to Motor4 |
-| `RC7_OPTION` | 153 | Arm switch on CH7 |
-| `BATT_MONITOR` | 4 | Analog power module (reboot after setting) |
-| `BATT_VOLT_MULT` / `BATT_AMP_PERVLT` | 18.18 / 36.36 | PM02 scaling; adjust voltage against a multimeter |
+| `RC7_OPTION` | 153 | Arm/disarm on CH7 |
+| `BATT_MONITOR` | 4 | Analog voltage and current |
+| `BATT_VOLT_MULT` / `BATT_AMP_PERVLT` | 18.18 / 36.36 | PM02 scaling |
+| `MOT_BAT_CURR_MAX` | 55 | Current limit, pending confirmation |
 
-## Problems
-
-- **Wrong firmware.** It came with `Pixhawk6C-bdshot`. Reflashed to plain `Pixhawk6C` (Setup > Install Firmware).
-- **Slow ESC beep (about 1/s) = no signal.** Causes: the wrong firmware, the safety switch, and a bad channel.
-- **Motor 1 dead, others fine.** Found by swapping the ESC 1 and ESC 2 plugs on the breakout to see whether the fault followed the ESC or stayed on the output. Fixed. If an output ever dies, move the ESC to a spare output and reassign `SERVOx_FUNCTION`.
-- **"PreArm: Logging failed."** Needs a FAT32 microSD card (32 GB or smaller) in the 6C.
-- **Battery reads 0 V.** Set up the battery monitor and reboot.
-- **Disarms after 10 s on the bench.** Normal. ArduPilot auto-disarms at idle throttle.
-
-## Procedures
-
-**ESC calibration** (props off): Setup > Mandatory Hardware > ESC Calibration > Calibrate ESCs. Unplug USB and battery, then plug in the battery only. Wait for the beeps to finish, then unplug. Redo after any firmware or `MOT_PWM_TYPE` change.
-
-**Binding:** On the QX7, set Internal RF to D16. Hold the X8R's F/S button and power on (solid red + green = bind mode). Press [Bnd] on the radio and pick Ch1-8 Telem ON. Power cycle; solid green = connected. If it won't bind, the radio and receiver firmware versions don't match.
-
-**Radio calibration:** Center all trims first. Don't use radio trims to fix drift.
-
-## Arming
-
-- **SF on**, then **hold SH 1.5 s** to arm. Throttle must be all the way down.
-- **SF off** disarms instantly.
-
-QX7 setup:
-
-| | Function | V1 | V2 | AND switch | Delay |
-|---|---|---|---|---|---|
-| L1 | Sticky | L2 | SF↑ | SF↓ | 0 |
-| L2 | AND | SH↓ | SF↓ | --- | 1.5 |
-
-CH7 mix: one line, source L1, weight 100, trim off, no switch.
+### Arming
+- SF on, then hold SH for 1.5 s with throttle at minimum. SF off disarms immediately.
+- L1: Sticky, V1 L2, V2 SF↑, AND SF↓. L2: AND, SH↓ and SF↓, delay 1.5 s. CH7 mix source L1.
 
 ## To do
-
-- [ ] Confirm the arm switch holds
-- [ ] Check battery voltage against a multimeter
-- [ ] Flight modes on a 3-position switch (CH5)
-- [ ] Accel and compass calibration
-- [ ] Radio failsafe: QX7 set to No pulses, ArduPilot action Land
-- [ ] Range check (about 30 m)
-- [ ] Check motor directions and props before first flight
+- [x] Upgrade power path (PDB-HEX installed week of Oct 26)
+- [ ] Resolve non-uniform motor spin-up (`motor-spin-troubleshooting.md`)
+- [ ] Match battery monitor scaling to the board doing current sensing (PM02: 36.36, PDB-HEX: 80)
+- [ ] Confirm the arm switch latch after the motor fix
+- [ ] Battery failsafes: `BATT_LOW_MAH = 1300`, `BATT_CRT_MAH = 780`, action Land
+- [ ] Radio failsafe in Mission Planner set to Land
+- [ ] Accelerometer calibration; set `MOT_SPIN_ARM` and `MOT_SPIN_MIN`
+- [ ] Range check at about 30 m
+- [ ] OptiTrack bridge, then Loiter
+- [ ] Verify motor order, rotation direction and prop orientation before the next flight
