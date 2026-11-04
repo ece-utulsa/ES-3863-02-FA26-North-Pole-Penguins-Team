@@ -9,3 +9,11 @@ Hostname:Penguins
 IP Address: 192.168.3.131
 
 ssh penguins26@192.168.3.131
+
+
+UPDATED
+ssh penguins26@192.168.1.205
+username: penguins26
+password: WaddlewaddleTU
+
+** The IP address seems to keep changing, if it doesn't work, sign into PI using monitor, run hostname -I to find new IP address **
