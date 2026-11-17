@@ -52,6 +52,10 @@ Related: `motor-spin-troubleshooting.md`
 - Confirmed the hardware safety switch is disabled (`BRD_SAFETY_DEFLT = 0`, then reboot).
 - Wrote `motor-spin-troubleshooting.md`.
 
+### Nov 16: Drone finally flew!
+- Put motors in correct configurationg (starting with top right, A B C D clockwise)
+- Set motors to correct CW or CCW, correct props as well
+
 ## Current configuration
 
 ### Wiring
