@@ -1,6 +1,0 @@
-CircuitPython (adafruit):https://learn.adafruit.com/circuitpython-on-raspberrypi-linux
-ADXL345 with Raspberry Pi: https://learn.adafruit.com/adxl345-digital-accelerometer/python-and-circuitpython
-MPU6050 with Raspberry Pi (I2C): https://www.instructables.com/How-to-Use-the-MPU6050-With-the-Raspberry-Pi-4/
-
-
-Optitrack Navigation: https://ardupilot.org/copter/docs/common-optitrack.html
