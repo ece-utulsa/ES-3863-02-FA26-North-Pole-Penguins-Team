@@ -8,3 +8,6 @@
 *.gz
 *.toc
 *.dxf~
+
+# Ignore extra Librecad files
+*.dxf~
