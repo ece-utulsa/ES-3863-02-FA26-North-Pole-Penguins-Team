@@ -56,6 +56,12 @@ Related: `motor-spin-troubleshooting.md`
 - Put motors in correct configurationg (starting with top right, A B C D clockwise)
 - Set motors to correct CW or CCW, correct props as well
 
+### Dec 4: Electromagnet Mostly Working
+- Have not updated log in a while, but drone flies well
+- Electromagnet hardware works
+- EM software has been configured but not tested
+- Starting autonomy research
+
 ## Current configuration
 
 ### Wiring
