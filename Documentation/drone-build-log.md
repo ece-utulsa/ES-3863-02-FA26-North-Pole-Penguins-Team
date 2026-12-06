@@ -59,7 +59,7 @@ Related: `motor-spin-troubleshooting.md`
 ### Dec 4: Electromagnet Mostly Working
 - Have not updated log in a while, but drone flies well
 - Electromagnet hardware works
-- EM software has been configured but not tested
+- EM software has been configured, but not working. I think the issue is the controls have been altered from the side of the controller; will have to check with Ethan when he is back.
 - Starting autonomy research
 
 ## Current configuration
