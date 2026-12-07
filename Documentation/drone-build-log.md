@@ -62,6 +62,13 @@ Related: `motor-spin-troubleshooting.md`
 - EM software has been configured, but not working. I think the issue is the controls have been altered from the side of the controller; will have to check with Ethan when he is back.
 - Starting autonomy research
 
+### Dec 7: ELECTROMAGNET WORKS!!!
+- set SERVO9_FUNCTION to GPIO (-1)
+- set RC5_OPTION to Relay1 On/Off (28)
+- set RELAY1_FUNCTION to 1
+- set RELAY1_PIN to 50
+- now we just have autonomy left, and finish rebuilding the nice model
+
 ## Current configuration
 
 ### Wiring
