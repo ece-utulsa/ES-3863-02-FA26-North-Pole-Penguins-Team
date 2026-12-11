@@ -9,7 +9,7 @@
 ```192.168.1.240/24```
 
 ## Quickstart
-```mavproxy.py --master=/dev/ttyUSB0```
+```mavproxy.py --master=/dev/ttyUSB0 --baudrate 57600 --out=udp:127.0.0.1:14550```
 
 ## To check QGC Baud Rate: 
 - Normally, MAVProxy autodetects baud rate
@@ -27,6 +27,27 @@
 - To connect with QGC: ```mavproxy.py --master=/dev/ttyACM0 --baudrate 115200 --out 127.0.0.1:14550```
 - or use shortcut: ```mavproxy.py --out 127.0.0.1:14550```
 - open the ground station software and select a UDP connection on port 14550.
+
+## To watch optitrack location (not in MAVProxy):
+- (make sure you have correct NATNET version)
+```
+cd /home/alice/natnet41/samples/PythonClient
+ls -la
+python3 PythonSample.py
+```
+- Server IP: 192.168.1.10
+- Client IP: 192.168.1.240
+
+## Start Optitrack in MAVProxy
+```
+module load optitrack
+optitrack set server 192.168.1.10
+optitrack set client 192.168.1.240
+optitrack set obj_id 1
+optitrack set multicast False
+optitrack set print_lv 0
+optitrack start
+```
 
 ## Sources
 - Optitrack with MAVProxy: [Optitrack for Non-GPS Navigation](https://ardupilot.org/copter/docs/common-optitrack.html)

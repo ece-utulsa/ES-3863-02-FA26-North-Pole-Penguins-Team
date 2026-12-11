@@ -69,6 +69,13 @@ Related: `motor-spin-troubleshooting.md`
 - set RELAY1_PIN to 50
 - now we just have autonomy left, and finish rebuilding the nice model
 
+### Dec 10: Baby Steps in autonomy
+- We have motive sending the data to my computer and it reading it no problem
+- We can mostly get the motive data through MAVProxy as well
+- We got major error when we tried to remove prearm check fails (specifically VisOdom not healthy)
+- Once we messed up prearm check stuff, the motive data stopped going through
+- TO DO; get motive data working again!
+
 ## Current configuration
 
 ### Wiring
