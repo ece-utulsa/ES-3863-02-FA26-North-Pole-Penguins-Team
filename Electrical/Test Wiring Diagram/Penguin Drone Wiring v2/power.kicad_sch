@@ -1,0 +1,1054 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "eb862470-a049-4c60-b009-e9b357993ea5")
+	(paper "A3")
+	(title_block
+		(title "Penguin Drone Wiring Diagram")
+		(date "2026-12-10")
+		(rev "2")
+		(company "North Pole Penguins · ES-3863-02")
+		(comment 1 "POWER2 ← PM02")
+		(comment 2 "Quad X · Pixhawk 6C · ArduCopter 4.7")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 40.4 53.9)
+		(end 134.6 66.1)
+		(stroke
+			(width 0.01)
+			(type solid)
+			(color 244 246 248 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "1051ef8e-899a-4a7a-8fd4-900780d53eeb")
+	)
+	(rectangle
+		(start 40.4 79.9)
+		(end 134.6 92.1)
+		(stroke
+			(width 0.01)
+			(type solid)
+			(color 244 246 248 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "1dbd87f2-97d1-4dba-9743-35359e21fc2d")
+	)
+	(circle
+		(center 47 112)
+		(radius 3.4)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "29982623-61cd-4790-9ac2-510a53ff5272")
+	)
+	(rectangle
+		(start 270.4 105.9)
+		(end 364.6 118.1)
+		(stroke
+			(width 0.01)
+			(type solid)
+			(color 244 246 248 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "308fc48a-4f3e-4604-87e1-32cac81062bc")
+	)
+	(circle
+		(center 358 86)
+		(radius 3.4)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "33f25e93-d66c-471c-bc98-50ec327b3039")
+	)
+	(circle
+		(center 47 73)
+		(radius 3.4)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "38e2d0fc-76c3-446a-a91a-2dfd27935fc8")
+	)
+	(circle
+		(center 47 60)
+		(radius 3.4)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "3b70887e-07d0-4563-a8b1-7148a0ad3903")
+	)
+	(rectangle
+		(start 40 52)
+		(end 135 140)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 239 108 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "42970e0b-9fb5-431d-b5e5-90537daf7e54")
+	)
+	(circle
+		(center 358 112)
+		(radius 3.4)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "56dfe7e2-0167-4e6a-8a4c-0362fdb10fba")
+	)
+	(circle
+		(center 47 86)
+		(radius 3.4)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "5929a7a3-1c5c-4f1e-91af-300d7a300cc8")
+	)
+	(rectangle
+		(start 40 42)
+		(end 135 52)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 239 108 0 1)
+		)
+		(fill
+			(type color)
+			(color 239 108 0 1)
+		)
+		(uuid "5cd6c7e9-00ac-4b38-942f-bf8f4a2d44fd")
+	)
+	(rectangle
+		(start 40 150)
+		(end 365 189.4)
+		(stroke
+			(width 0.3)
+			(type solid)
+			(color 184 194 204 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "669672b0-512d-4b5e-b7d0-8bff1c016afa")
+	)
+	(circle
+		(center 47 125)
+		(radius 3.4)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9236f42a-cd9a-4d5c-be6c-d906aeb227f3")
+	)
+	(circle
+		(center 358 60)
+		(radius 3.4)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "92d3ae73-98af-4843-b636-a0f0e886d7b5")
+	)
+	(rectangle
+		(start 270.4 53.9)
+		(end 364.6 66.1)
+		(stroke
+			(width 0.01)
+			(type solid)
+			(color 244 246 248 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "949e8cbb-58f0-4c0f-bec4-9e0106115a2c")
+	)
+	(rectangle
+		(start 270.4 79.9)
+		(end 364.6 92.1)
+		(stroke
+			(width 0.01)
+			(type solid)
+			(color 244 246 248 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "acf4a99d-8d9e-4539-b5a3-e6ea7b6d7bc5")
+	)
+	(circle
+		(center 358 99)
+		(radius 3.4)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b63b81cf-7caf-4ce1-9847-79b885897632")
+	)
+	(rectangle
+		(start 270 52)
+		(end 365 140)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 239 108 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b8d4a90d-e022-4139-876b-176f8da0f2c0")
+	)
+	(circle
+		(center 47 99)
+		(radius 3.4)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "bb957caa-26f3-4e0c-ac41-b45aae63551d")
+	)
+	(circle
+		(center 358 73)
+		(radius 3.4)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "dfc81681-d9d1-4239-be68-3215a6fd8811")
+	)
+	(rectangle
+		(start 40.4 105.9)
+		(end 134.6 118.1)
+		(stroke
+			(width 0.01)
+			(type solid)
+			(color 244 246 248 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "e110d450-12d0-47d4-b238-daf46a83eab8")
+	)
+	(rectangle
+		(start 270 42)
+		(end 365 52)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 239 108 0 1)
+		)
+		(fill
+			(type color)
+			(color 239 108 0 1)
+		)
+		(uuid "e491f6bf-1789-4f3e-8ee5-7a224611ff1f")
+	)
+	(circle
+		(center 358 125)
+		(radius 3.4)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e593cd14-57bf-4137-b55c-e9ab68c5ca08")
+	)
+	(text "POWER2 feeds battery monitor 2 on ArduPilot. Check BATT_VOLT_PIN / BATT_CURR_PIN."
+		(exclude_from_sim no)
+		(at 43 180.6 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "08145201-c604-4c0d-aa2f-60c1641ffec2")
+	)
+	(text "VDD 5V in"
+		(exclude_from_sim no)
+		(at 53 73 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.6 3.6)
+				(thickness 0.54)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "16d1e845-e5ef-44d7-b908-35bef0f99ede")
+	)
+	(text "GND"
+		(exclude_from_sim no)
+		(at 53 125 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.6 3.6)
+				(thickness 0.54)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "16fb624a-c4a4-41cd-97a2-3aa51bd606a6")
+	)
+	(text "GND"
+		(exclude_from_sim no)
+		(at 273 112 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.6 3.6)
+				(thickness 0.54)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "1c952113-ce38-4c17-b976-8b8163873ed4")
+	)
+	(text "black"
+		(exclude_from_sim no)
+		(at 202.5 122.4 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.5 2.5)
+				(thickness 0.375)
+				(italic yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "2063d0e4-733a-4b01-932c-8043becac934")
+	)
+	(text "1"
+		(exclude_from_sim no)
+		(at 358 60 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "21c596a4-d2a0-4af0-a014-b5b102ff4b90")
+	)
+	(text "5"
+		(exclude_from_sim no)
+		(at 47 112 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "23fd8dc4-861f-4ff0-b09a-1ab23f642dfa")
+	)
+	(text "5"
+		(exclude_from_sim no)
+		(at 358 112 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "2862bda5-8981-47b7-ba51-4c8c92d3cc5f")
+	)
+	(text "Wire colours are the usual Holybro cable (2 red, 4 black); only red and black were seen."
+		(exclude_from_sim no)
+		(at 43 175.7 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "30177dfc-7805-473f-acd8-970270c89ddb")
+	)
+	(text "3"
+		(exclude_from_sim no)
+		(at 358 86 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "3253d7c4-47b0-444c-8a64-0b7da24e26a9")
+	)
+	(text "4"
+		(exclude_from_sim no)
+		(at 358 99 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "36aac417-5aa4-474d-86e1-33dbf70d7af4")
+	)
+	(text "VOLTAGE sense"
+		(exclude_from_sim no)
+		(at 53 99 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.6 3.6)
+				(thickness 0.54)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "3776702f-a1c0-42c7-a116-915569b2d67a")
+	)
+	(text "6"
+		(exclude_from_sim no)
+		(at 358 125 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "50c7618d-3c74-4b83-a556-1a6dfdb33a92")
+	)
+	(text "Notes"
+		(exclude_from_sim no)
+		(at 43 155 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.45)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "54f454ed-0172-4489-a728-a94f9587ba1c")
+	)
+	(text "CURRENT sense"
+		(exclude_from_sim no)
+		(at 53 86 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.6 3.6)
+				(thickness 0.54)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "580e2c0b-1429-4651-9eb0-1debfd7c2426")
+	)
+	(text "3"
+		(exclude_from_sim no)
+		(at 47 86 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "588d3153-a2da-4fed-8db9-7b84558ebb62")
+	)
+	(text "from log / DXF"
+		(exclude_from_sim no)
+		(at 323 26 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.3 2.3)
+				(thickness 0.345)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "5ac6558f-16a8-4616-a77e-b324ceb6eb20")
+	)
+	(text "Holybro PM02 · 6-pin out"
+		(exclude_from_sim no)
+		(at 273 47 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.4 3.4)
+				(thickness 0.51)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "6371f7ed-efa2-4a7b-81ef-4061d5c99e80")
+	)
+	(text "5.3 V out"
+		(exclude_from_sim no)
+		(at 273 73 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.6 3.6)
+				(thickness 0.54)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "64622006-b9e3-4901-a14d-a49860fa551b")
+	)
+	(text "black"
+		(exclude_from_sim no)
+		(at 202.5 96.4 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.5 2.5)
+				(thickness 0.375)
+				(italic yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "68abd7b0-b6b9-4509-b69d-135481e1806b")
+	)
+	(text "5.3 V out"
+		(exclude_from_sim no)
+		(at 273 60 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.6 3.6)
+				(thickness 0.54)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "6c6e3419-aa9f-4d24-a28f-8e2899cce347")
+	)
+	(text "red"
+		(exclude_from_sim no)
+		(at 202.5 57.4 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.5 2.5)
+				(thickness 0.375)
+				(italic yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "6f7990a2-2933-4ffc-9683-e38b1d27ca23")
+	)
+	(text "VDD 5V in"
+		(exclude_from_sim no)
+		(at 53 60 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.6 3.6)
+				(thickness 0.54)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "755a0409-7d2f-499b-b480-ab20027a44e3")
+	)
+	(text "seen in photos"
+		(exclude_from_sim no)
+		(at 273 26 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.3 2.3)
+				(thickness 0.345)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "780bdd4e-3546-4c5f-aa16-78263f96fdbc")
+	)
+	(text "Far end: build log names a Holybro PM02. The cable was not traced to it, and the PM02"
+		(exclude_from_sim no)
+		(at 43 165.9 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "798ba9f5-7349-4ca1-8899-142b915075c9")
+	)
+	(text "Pixhawk end: plug seated in POWER2, POWER1 empty (IMG_0906, 0908, 0923)."
+		(exclude_from_sim no)
+		(at 43 161 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "83b3f937-9617-4bfc-a5d5-ec8e99880c89")
+	)
+	(text "6"
+		(exclude_from_sim no)
+		(at 47 125 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "8bd93e99-df13-4d76-b13e-b3367b4e50d0")
+	)
+	(text "battery-side tap (before or after the PDB-HEX) is not visible in the photos."
+		(exclude_from_sim no)
+		(at 43 170.8 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "8dda918c-e0ba-473c-8824-4adfdd9772a3")
+	)
+	(text "Current out"
+		(exclude_from_sim no)
+		(at 273 86 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.6 3.6)
+				(thickness 0.54)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "914bdb8e-c9d0-4b42-90da-0015be06ed21")
+	)
+	(text "black"
+		(exclude_from_sim no)
+		(at 202.5 83.4 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.5 2.5)
+				(thickness 0.375)
+				(italic yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "9fdc71c3-c046-4b80-a118-6d9bfba436a3")
+	)
+	(text "red"
+		(exclude_from_sim no)
+		(at 202.5 70.4 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.5 2.5)
+				(thickness 0.375)
+				(italic yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "a21f9bfa-60f4-41c1-b43a-b913f6e5641d")
+	)
+	(text "black"
+		(exclude_from_sim no)
+		(at 202.5 109.4 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.5 2.5)
+				(thickness 0.375)
+				(italic yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "a2fdee72-0065-4afd-886c-cd00d630fd4f")
+	)
+	(text "verify"
+		(exclude_from_sim no)
+		(at 373 26 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.3 2.3)
+				(thickness 0.345)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "a39802ca-d287-4eb0-9a5b-c74d34ef6a51")
+	)
+	(text "Pixhawk 6C · POWER2"
+		(exclude_from_sim no)
+		(at 43 47 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.4 3.4)
+				(thickness 0.51)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "b01a7d07-4d4f-452e-a6d4-fea1894809c7")
+	)
+	(text "POWER2 ← PM02"
+		(exclude_from_sim no)
+		(at 15 21 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 7 7)
+				(thickness 1.05)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "ba39969b-32e9-40d9-a89e-56fc4d02d052")
+	)
+	(text "2"
+		(exclude_from_sim no)
+		(at 47 73 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "bcf51735-e692-42a8-8812-9046cf4515ee")
+	)
+	(text "Flight-controller power and battery sense."
+		(exclude_from_sim no)
+		(at 15 28.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.45)
+				(color 95 107 122 1)
+			)
+			(justify left)
+		)
+		(uuid "cbd2729d-fbdf-4248-8cc1-fccffd6ff4e5")
+	)
+	(text "Pin functions: Holybro Pixhawk 6C port reference."
+		(exclude_from_sim no)
+		(at 43 185.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "cc6bf0c2-993c-42a1-941a-da30322ad34c")
+	)
+	(text "1"
+		(exclude_from_sim no)
+		(at 47 60 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "cd950078-0bee-4390-8c6e-1a90464ded51")
+	)
+	(text "2"
+		(exclude_from_sim no)
+		(at 358 73 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "d4239608-c3db-49cf-b583-73c9a66f54d0")
+	)
+	(text "GND"
+		(exclude_from_sim no)
+		(at 53 112 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.6 3.6)
+				(thickness 0.54)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "d5153661-7552-4646-b909-9350d39258aa")
+	)
+	(text "Voltage out"
+		(exclude_from_sim no)
+		(at 273 99 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.6 3.6)
+				(thickness 0.54)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "f70a1c92-e162-49a1-9233-3a8fc8ddaa75")
+	)
+	(text "4"
+		(exclude_from_sim no)
+		(at 47 99 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "fce0de06-70c6-4f13-bcc6-8a896b20296c")
+	)
+	(text "GND"
+		(exclude_from_sim no)
+		(at 273 125 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.6 3.6)
+				(thickness 0.54)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "ff433706-872c-4bb9-b7ad-919ba19d4865")
+	)
+	(polyline
+		(pts
+			(xy 135 125) (xy 270 125)
+		)
+		(stroke
+			(width 1.5)
+			(type dash)
+			(color 38 50 56 1)
+		)
+		(uuid "19d1f17b-5854-4a3a-bf07-e92214b15c11")
+	)
+	(polyline
+		(pts
+			(xy 135 60) (xy 270 60)
+		)
+		(stroke
+			(width 1.5)
+			(type dash)
+			(color 211 47 47 1)
+		)
+		(uuid "66f8c0af-a56a-42be-8c72-aec8d8a610f7")
+	)
+	(polyline
+		(pts
+			(xy 255 26) (xy 271 26)
+		)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(uuid "7b22f0e0-04dc-45b7-bdab-2297749a0979")
+	)
+	(polyline
+		(pts
+			(xy 135 86) (xy 270 86)
+		)
+		(stroke
+			(width 1.5)
+			(type dash)
+			(color 95 107 122 1)
+		)
+		(uuid "7fa0a18e-e681-49a6-a206-621c1fa0d0a5")
+	)
+	(polyline
+		(pts
+			(xy 15 32) (xy 405 32)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 184 194 204 1)
+		)
+		(uuid "8288119b-888a-42dd-b08b-34a5a2ca1aba")
+	)
+	(polyline
+		(pts
+			(xy 135 73) (xy 270 73)
+		)
+		(stroke
+			(width 1.5)
+			(type dash)
+			(color 211 47 47 1)
+		)
+		(uuid "ba65bf45-28ce-4859-ac0b-715b9c510a5d")
+	)
+	(polyline
+		(pts
+			(xy 135 112) (xy 270 112)
+		)
+		(stroke
+			(width 1.5)
+			(type dash)
+			(color 38 50 56 1)
+		)
+		(uuid "bead6e97-2a89-445b-aeba-092c54a5420f")
+	)
+	(polyline
+		(pts
+			(xy 355 26) (xy 371 26)
+		)
+		(stroke
+			(width 0.8)
+			(type dot)
+			(color 31 41 51 1)
+		)
+		(uuid "d1e03552-7cfc-4614-967b-adf0acd86165")
+	)
+	(polyline
+		(pts
+			(xy 305 26) (xy 321 26)
+		)
+		(stroke
+			(width 0.8)
+			(type dash)
+			(color 31 41 51 1)
+		)
+		(uuid "df30bcbe-4cf3-4b43-83be-add03b3a5de6")
+	)
+	(polyline
+		(pts
+			(xy 135 99) (xy 270 99)
+		)
+		(stroke
+			(width 1.5)
+			(type dash)
+			(color 95 107 122 1)
+		)
+		(uuid "e72b244d-65de-48ff-a825-c30a147af493")
+	)
+)

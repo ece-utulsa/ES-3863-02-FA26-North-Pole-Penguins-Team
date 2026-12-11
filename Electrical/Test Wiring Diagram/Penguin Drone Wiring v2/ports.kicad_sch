@@ -1,0 +1,1154 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "4a0bd231-0c67-4435-be74-92d58ec4571e")
+	(paper "A3")
+	(title_block
+		(title "Penguin Drone Wiring Diagram")
+		(date "2026-12-10")
+		(rev "2")
+		(company "North Pole Penguins · ES-3863-02")
+		(comment 1 "Pixhawk 6C port usage")
+		(comment 2 "Quad X · Pixhawk 6C · ArduCopter 4.7")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 96 72)
+		(end 148 92)
+		(stroke
+			(width 0.4)
+			(type solid)
+			(color 107 119 133 1)
+		)
+		(fill
+			(type color)
+			(color 58 69 82 1)
+		)
+		(uuid "000f0491-224c-4473-a263-566d8acc2d88")
+	)
+	(rectangle
+		(start 40 168)
+		(end 92 188)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 106 27 154 1)
+		)
+		(fill
+			(type color)
+			(color 106 27 154 1)
+		)
+		(uuid "0d3f8eb5-2694-4016-bcf7-f3ae38d92ba5")
+	)
+	(rectangle
+		(start 40 72)
+		(end 92 92)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 239 108 0 1)
+		)
+		(fill
+			(type color)
+			(color 239 108 0 1)
+		)
+		(uuid "16f2515b-9e9e-4cd6-bdaa-d394caf08c70")
+	)
+	(rectangle
+		(start 152 48)
+		(end 204 68)
+		(stroke
+			(width 0.4)
+			(type solid)
+			(color 107 119 133 1)
+		)
+		(fill
+			(type color)
+			(color 58 69 82 1)
+		)
+		(uuid "1a6a24b9-76a3-445d-80ab-85c24a0f76ca")
+	)
+	(rectangle
+		(start 40 144)
+		(end 92 164)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 184 134 11 1)
+		)
+		(fill
+			(type color)
+			(color 184 134 11 1)
+		)
+		(uuid "205e310e-5a5d-4b56-b6d9-a7d714de58be")
+	)
+	(rectangle
+		(start 40 96)
+		(end 92 116)
+		(stroke
+			(width 0.4)
+			(type solid)
+			(color 107 119 133 1)
+		)
+		(fill
+			(type color)
+			(color 58 69 82 1)
+		)
+		(uuid "314ba94f-43a1-462c-9ab1-ce8662cc13ed")
+	)
+	(rectangle
+		(start 230 44)
+		(end 405 135.9)
+		(stroke
+			(width 0.3)
+			(type solid)
+			(color 184 194 204 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "476e7e43-778f-43d9-9670-d389e8067cc1")
+	)
+	(rectangle
+		(start 96 120)
+		(end 148 140)
+		(stroke
+			(width 0.4)
+			(type solid)
+			(color 107 119 133 1)
+		)
+		(fill
+			(type color)
+			(color 58 69 82 1)
+		)
+		(uuid "515cefdc-bd2c-4909-8b47-842afb4d8f59")
+	)
+	(rectangle
+		(start 96 144)
+		(end 148 164)
+		(stroke
+			(width 0.4)
+			(type solid)
+			(color 107 119 133 1)
+		)
+		(fill
+			(type color)
+			(color 58 69 82 1)
+		)
+		(uuid "7787b7be-0251-463e-9c79-eb056abfeb8e")
+	)
+	(rectangle
+		(start 96 48)
+		(end 148 68)
+		(stroke
+			(width 0.4)
+			(type solid)
+			(color 107 119 133 1)
+		)
+		(fill
+			(type color)
+			(color 58 69 82 1)
+		)
+		(uuid "869d5943-d791-4959-b3ca-18874b4404bc")
+	)
+	(rectangle
+		(start 96 168)
+		(end 148 188)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 21 101 192 1)
+		)
+		(fill
+			(type color)
+			(color 21 101 192 1)
+		)
+		(uuid "97327153-36fd-4a88-8d8f-ce0e46d3b11e")
+	)
+	(rectangle
+		(start 152 72)
+		(end 204 92)
+		(stroke
+			(width 0.4)
+			(type solid)
+			(color 107 119 133 1)
+		)
+		(fill
+			(type color)
+			(color 58 69 82 1)
+		)
+		(uuid "9c219e64-39b1-4e38-8b08-4b760826afdd")
+	)
+	(rectangle
+		(start 32 36)
+		(end 212 206)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type color)
+			(color 43 52 64 1)
+		)
+		(uuid "a54d0b07-064c-438f-ba12-6edc7e4418e5")
+	)
+	(rectangle
+		(start 152 96)
+		(end 204 116)
+		(stroke
+			(width 0.4)
+			(type solid)
+			(color 107 119 133 1)
+		)
+		(fill
+			(type color)
+			(color 58 69 82 1)
+		)
+		(uuid "a8219daa-5a7b-4147-9ed8-364bf39dfb65")
+	)
+	(rectangle
+		(start 40 48)
+		(end 92 68)
+		(stroke
+			(width 0.4)
+			(type solid)
+			(color 107 119 133 1)
+		)
+		(fill
+			(type color)
+			(color 58 69 82 1)
+		)
+		(uuid "e7370d21-8e1c-4aa1-9578-41b98d0805c8")
+	)
+	(rectangle
+		(start 152 120)
+		(end 204 140)
+		(stroke
+			(width 0.4)
+			(type solid)
+			(color 107 119 133 1)
+		)
+		(fill
+			(type color)
+			(color 58 69 82 1)
+		)
+		(uuid "e8596b96-6011-4f2c-8418-be90a3821d20")
+	)
+	(rectangle
+		(start 40 120)
+		(end 92 140)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 0 131 143 1)
+		)
+		(fill
+			(type color)
+			(color 0 131 143 1)
+		)
+		(uuid "f517b94e-2038-4f42-a275-ab7c90430ed1")
+	)
+	(rectangle
+		(start 96 96)
+		(end 148 116)
+		(stroke
+			(width 0.4)
+			(type solid)
+			(color 107 119 133 1)
+		)
+		(fill
+			(type color)
+			(color 58 69 82 1)
+		)
+		(uuid "fe2d658d-de85-47dd-adf3-68ef1110c8f1")
+	)
+	(text "✓ seen in photos"
+		(exclude_from_sim no)
+		(at 98 185 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(thickness 0.3)
+				(italic yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "008eb594-7e2e-403d-9cb0-9dedc8cfcfe7")
+	)
+	(text "Port usage"
+		(exclude_from_sim no)
+		(at 233 49 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.45)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "014f26c5-5ece-42b9-a010-0e10d9a84618")
+	)
+	(text "TELEM1"
+		(exclude_from_sim no)
+		(at 42 123.4 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "01d40289-1a07-4c0c-8aec-74ee7ffe9961")
+	)
+	(text "empty"
+		(exclude_from_sim no)
+		(at 42 106 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.1 2.1)
+				(thickness 0.315)
+				(italic yes)
+				(color 154 165 177 1)
+			)
+			(justify left)
+		)
+		(uuid "053362c9-fc47-4257-8d15-779a847680f9")
+	)
+	(text "TELEM3"
+		(exclude_from_sim no)
+		(at 154 123.1 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.4 2.4)
+				(thickness 0.36)
+				(bold yes)
+				(color 197 205 214 1)
+			)
+			(justify left)
+		)
+		(uuid "06762d25-02fa-4829-b293-5a8a169c8182")
+	)
+	(text "  TELEM1  ↔ Holybro SiK 915 MHz radio, SERIAL1 MAVLink2 57600."
+		(exclude_from_sim no)
+		(at 233 64.1 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "0a66eb33-14cf-42b9-9508-e8495bde4d15")
+	)
+	(text "SiK radio (white sleeve)"
+		(exclude_from_sim no)
+		(at 42 129.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.2 2.2)
+				(thickness 0.33)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "10c75200-9faa-4e13-8d1a-c0a606a667cd")
+	)
+	(text "  The team DXF said \"PWM 7\". The Dec 7 log sets SERVO9_FUNCTION = -1"
+		(exclude_from_sim no)
+		(at 233 91.4 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "11c37dca-90da-4955-9b62-4852efde14f1")
+	)
+	(text "Pixhawk 6C port usage"
+		(exclude_from_sim no)
+		(at 15 21 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 7 7)
+				(thickness 1.05)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "14ac1308-d676-4165-860c-2ef7a9c92958")
+	)
+	(text "FMU PWM OUT"
+		(exclude_from_sim no)
+		(at 42 171.4 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "176effff-901b-4e43-ab34-ce5a6c345e39")
+	)
+	(text "  PPM/SBUS RC ← FrSky X8R SBUS."
+		(exclude_from_sim no)
+		(at 233 68.65 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "1cef1e75-5278-4887-b9c1-f30524460955")
+	)
+	(text "✓ seen in photos"
+		(exclude_from_sim no)
+		(at 42 137 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(thickness 0.3)
+				(italic yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "1eab2277-6680-4e97-854d-c07c9dda20f9")
+	)
+	(text "empty"
+		(exclude_from_sim no)
+		(at 154 130 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.1 2.1)
+				(thickness 0.315)
+				(italic yes)
+				(color 154 165 177 1)
+			)
+			(justify left)
+		)
+		(uuid "1f8a2ab8-9bf3-4d67-b33c-928f4e07274c")
+	)
+	(text "plug present"
+		(exclude_from_sim no)
+		(at 42 177.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.2 2.2)
+				(thickness 0.33)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "205cba66-ce3a-48b3-bf9c-dfeb3b81177d")
+	)
+	(text "  FMU PWM OUT → relay IN. FMU CH1 = SERVO9 = GPIO 50 (RELAY1_PIN)."
+		(exclude_from_sim no)
+		(at 233 77.75 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "20d3c7a8-2f83-4da3-b112-c9a85630af6a")
+	)
+	(text "  BATT_CURR_PIN 4). If voltage reads 0, set pins 5 / 14 or move"
+		(exclude_from_sim no)
+		(at 233 127.8 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "27d3856e-d309-4fce-b9c9-cfa9ad97c044")
+	)
+	(text "empty"
+		(exclude_from_sim no)
+		(at 154 82 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.1 2.1)
+				(thickness 0.315)
+				(italic yes)
+				(color 154 165 177 1)
+			)
+			(justify left)
+		)
+		(uuid "28be3fda-855d-46c1-b450-c6ba9f049ad2")
+	)
+	(text "  and RELAY1_PIN = 50. On the 6C, pin 50 is FMU PWM OUT CH1"
+		(exclude_from_sim no)
+		(at 233 95.95 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "2b83c344-47d5-4ce6-b52f-91300a9cae0a")
+	)
+	(text "SBUS OUT"
+		(exclude_from_sim no)
+		(at 98 99.1 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.4 2.4)
+				(thickness 0.36)
+				(bold yes)
+				(color 197 205 214 1)
+			)
+			(justify left)
+		)
+		(uuid "2bd507d7-3ad3-435b-a146-ac44b4fd43b2")
+	)
+	(text "empty"
+		(exclude_from_sim no)
+		(at 98 58 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.1 2.1)
+				(thickness 0.315)
+				(italic yes)
+				(color 154 165 177 1)
+			)
+			(justify left)
+		)
+		(uuid "3a111d74-59c1-4e13-b2f7-8afdded5ef69")
+	)
+	(text "Worth checking:"
+		(exclude_from_sim no)
+		(at 233 114.15 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "3e987048-447f-4285-9d5c-e3d9df3ad1b3")
+	)
+	(text "CAN2"
+		(exclude_from_sim no)
+		(at 154 99.1 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.4 2.4)
+				(thickness 0.36)
+				(bold yes)
+				(color 197 205 214 1)
+			)
+			(justify left)
+		)
+		(uuid "41e52a23-35e7-4292-adcb-a784f26dc480")
+	)
+	(text "X8R SBUS (green tape)"
+		(exclude_from_sim no)
+		(at 42 153.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.2 2.2)
+				(thickness 0.33)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "45288da9-af68-4d58-b019-73caff1d29de")
+	)
+	(text "empty"
+		(exclude_from_sim no)
+		(at 154 58 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.1 2.1)
+				(thickness 0.315)
+				(italic yes)
+				(color 154 165 177 1)
+			)
+			(justify left)
+		)
+		(uuid "47c1fed9-9408-499b-a0c9-b2b87d714838")
+	)
+	(text "CAN1"
+		(exclude_from_sim no)
+		(at 154 75.1 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.4 2.4)
+				(thickness 0.36)
+				(bold yes)
+				(color 197 205 214 1)
+			)
+			(justify left)
+		)
+		(uuid "4a65364c-ba32-4570-b102-9f8d39facd23")
+	)
+	(text "  in FMU PWM OUT, but its far end was not traced through the bundle."
+		(exclude_from_sim no)
+		(at 233 105.05 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "4aa3437f-4d93-441e-95e4-dab4303fbd60")
+	)
+	(text "✓ seen in photos"
+		(exclude_from_sim no)
+		(at 42 161 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(thickness 0.3)
+				(italic yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "4cda1626-5fef-4e83-98da-e0fca9663785")
+	)
+	(text "empty"
+		(exclude_from_sim no)
+		(at 98 106 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.1 2.1)
+				(thickness 0.315)
+				(italic yes)
+				(color 154 165 177 1)
+			)
+			(justify left)
+		)
+		(uuid "53554f30-0460-4e00-b8b4-a3aa41cb0d79")
+	)
+	(text "  POWER2  ← PM02 analog power module (POWER1 is empty)."
+		(exclude_from_sim no)
+		(at 233 59.55 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "57136d49-66ef-4db0-bda7-7ce85854e75e")
+	)
+	(text "POWER1"
+		(exclude_from_sim no)
+		(at 42 51.1 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.4 2.4)
+				(thickness 0.36)
+				(bold yes)
+				(color 197 205 214 1)
+			)
+			(justify left)
+		)
+		(uuid "5e335751-bcb6-4444-9cc5-df1464edd696")
+	)
+	(text "? end not traced"
+		(exclude_from_sim no)
+		(at 42 185 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(thickness 0.3)
+				(italic yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "5eee0e58-2d66-4061-a71e-c10ec9483cc5")
+	)
+	(text "PWM breakout harness"
+		(exclude_from_sim no)
+		(at 98 177.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.2 2.2)
+				(thickness 0.33)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "70bbea7a-3524-4c07-8ca5-011e2a26480b")
+	)
+	(text "POWER2"
+		(exclude_from_sim no)
+		(at 42 75.4 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "719adac2-ccaa-4826-814c-7a0ed09123da")
+	)
+	(text "Which connectors are populated, and what plugs into each."
+		(exclude_from_sim no)
+		(at 15 28.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.45)
+				(color 95 107 122 1)
+			)
+			(justify left)
+		)
+		(uuid "72c5cab7-6196-4692-b4d4-244bb1ad78c1")
+	)
+	(text "  the plug to POWER1. TELEM2 is unused (SERIAL2 is set to ADS-B)."
+		(exclude_from_sim no)
+		(at 233 132.35 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "7849b438-36cc-4004-9527-faf408803b8c")
+	)
+	(text "  (connector pin 2), so the relay is drawn there. A plug is visible"
+		(exclude_from_sim no)
+		(at 233 100.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "7a377ce3-a83a-4b96-b641-5ca9eb37cfa6")
+	)
+	(text "empty"
+		(exclude_from_sim no)
+		(at 98 154 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.1 2.1)
+				(thickness 0.315)
+				(italic yes)
+				(color 154 165 177 1)
+			)
+			(justify left)
+		)
+		(uuid "7a50c24c-f2ff-40df-83f5-b7bf8bb73aad")
+	)
+	(text "empty"
+		(exclude_from_sim no)
+		(at 98 130 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.1 2.1)
+				(thickness 0.315)
+				(italic yes)
+				(color 154 165 177 1)
+			)
+			(justify left)
+		)
+		(uuid "87ed110a-87cf-487b-a094-b602d317a9ec")
+	)
+	(text "I/O PWM OUT"
+		(exclude_from_sim no)
+		(at 98 171.4 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "89d1baa0-3cbe-4c91-8776-07d86138e7bd")
+	)
+	(text "DSM"
+		(exclude_from_sim no)
+		(at 98 51.1 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.4 2.4)
+				(thickness 0.36)
+				(bold yes)
+				(color 197 205 214 1)
+			)
+			(justify left)
+		)
+		(uuid "8eda66f4-0525-4960-a19e-ed3368f5bb8e")
+	)
+	(text ""
+		(exclude_from_sim no)
+		(at 233 82.3 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "978216a0-03a7-4734-aef4-d1f8ebd55ace")
+	)
+	(text "GPS2"
+		(exclude_from_sim no)
+		(at 98 75.1 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.4 2.4)
+				(thickness 0.36)
+				(bold yes)
+				(color 197 205 214 1)
+			)
+			(justify left)
+		)
+		(uuid "9b326bab-526b-4280-a661-230d287d6a07")
+	)
+	(text "empty"
+		(exclude_from_sim no)
+		(at 98 82 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.1 2.1)
+				(thickness 0.315)
+				(italic yes)
+				(color 154 165 177 1)
+			)
+			(justify left)
+		)
+		(uuid "a0e9f624-f0ff-4742-89df-b522bab7b940")
+	)
+	(text "  The build log puts the PM02 on POWER1, the photos show POWER2."
+		(exclude_from_sim no)
+		(at 233 118.7 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "a773e3d6-f488-47c3-9463-51623268c600")
+	)
+	(text "TELEM2"
+		(exclude_from_sim no)
+		(at 98 123.1 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.4 2.4)
+				(thickness 0.36)
+				(bold yes)
+				(color 197 205 214 1)
+			)
+			(justify left)
+		)
+		(uuid "b1997077-f1a8-4499-9a1e-3a774159c717")
+	)
+	(text "  ArduPilot defaults for the 6C read POWER1 (BATT_VOLT_PIN 8,"
+		(exclude_from_sim no)
+		(at 233 123.25 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "b5aa4851-a26f-4c51-b7ce-6e05422a2681")
+	)
+	(text "relay IN per GPIO 50"
+		(exclude_from_sim no)
+		(at 42 181 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.2 2.2)
+				(thickness 0.33)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "b7e80a0c-d8d7-43d6-9ae7-51336d8e8297")
+	)
+	(text "Ports in use (5 of 16):"
+		(exclude_from_sim no)
+		(at 233 55 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "c06d85dd-f568-4928-8532-b4150a80f98e")
+	)
+	(text "GPS1"
+		(exclude_from_sim no)
+		(at 42 99.1 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.4 2.4)
+				(thickness 0.36)
+				(bold yes)
+				(color 197 205 214 1)
+			)
+			(justify left)
+		)
+		(uuid "c2260b67-8238-4051-b590-ecb4a7f188f5")
+	)
+	(text "USB"
+		(exclude_from_sim no)
+		(at 154 51.1 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.4 2.4)
+				(thickness 0.36)
+				(bold yes)
+				(color 197 205 214 1)
+			)
+			(justify left)
+		)
+		(uuid "c25756c1-d8cc-4717-a55f-e80f5efe1328")
+	)
+	(text "Changed from the previous drawing:"
+		(exclude_from_sim no)
+		(at 233 86.85 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "c880996c-eea9-4d88-a10d-338f6c953c7b")
+	)
+	(text "pixhawk 6C · connector face (from IMG_0918 / 0923, not to scale)"
+		(exclude_from_sim no)
+		(at 36 42 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.4 2.4)
+				(thickness 0.36)
+				(italic yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "c9281e08-7afe-4b29-bd3b-c6485bc46bf2")
+	)
+	(text ""
+		(exclude_from_sim no)
+		(at 233 109.6 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "cf37823e-4684-4003-bab3-641b40e62615")
+	)
+	(text "PM02 6-pin cable"
+		(exclude_from_sim no)
+		(at 42 81.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.2 2.2)
+				(thickness 0.33)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "d1f2462d-ebd2-438d-b1f5-a0add6dec7b5")
+	)
+	(text "empty"
+		(exclude_from_sim no)
+		(at 42 58 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.1 2.1)
+				(thickness 0.315)
+				(italic yes)
+				(color 154 165 177 1)
+			)
+			(justify left)
+		)
+		(uuid "d5936c3d-5947-42bb-8fa5-48d90cb28293")
+	)
+	(text "empty"
+		(exclude_from_sim no)
+		(at 154 106 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.1 2.1)
+				(thickness 0.315)
+				(italic yes)
+				(color 154 165 177 1)
+			)
+			(justify left)
+		)
+		(uuid "d59a35b6-e331-4246-bb52-0be4543dc64e")
+	)
+	(text "I2C"
+		(exclude_from_sim no)
+		(at 98 147.1 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.4 2.4)
+				(thickness 0.36)
+				(bold yes)
+				(color 197 205 214 1)
+			)
+			(justify left)
+		)
+		(uuid "dd691e0e-c27a-4989-b80d-07c6dcaf5931")
+	)
+	(text "PPM/SBUS RC"
+		(exclude_from_sim no)
+		(at 42 147.4 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "f4a98237-648a-49bf-8457-bd6ab8312ac7")
+	)
+	(text "  I/O PWM OUT → Holybro PWM breakout (MAIN outputs = SERVO1–8)."
+		(exclude_from_sim no)
+		(at 233 73.2 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "f69c3ea6-0786-4dfd-b21f-0dfbe8222807")
+	)
+	(text "✓ seen in photos"
+		(exclude_from_sim no)
+		(at 42 89 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2 2)
+				(thickness 0.3)
+				(italic yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "fafd4ff2-c5ff-4903-a7ef-ac3cab311a61")
+	)
+	(polyline
+		(pts
+			(xy 15 32) (xy 405 32)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 184 194 204 1)
+		)
+		(uuid "7a10b3ca-e9d6-436f-920b-cb7389615c12")
+	)
+)

@@ -1,0 +1,7 @@
+--- KiCad ---
+
+just open "Penguin Wiring Diagram" KiCad Board 10.0 file and it will open KiCad
+
+--- PDF ---
+
+alternatively, open "Penguin Wiring Diagram" .pdf file to view without KiCad

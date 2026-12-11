@@ -1,0 +1,1826 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "1c8cc29f-247f-4721-a21a-552963a37994")
+	(paper "A3")
+	(title_block
+		(title "Penguin Drone Wiring Diagram")
+		(date "2026-12-10")
+		(rev "2")
+		(company "North Pole Penguins · ES-3863-02")
+		(comment 1 "ESC signals: I/O PWM OUT → breakout → ESCs")
+		(comment 2 "Quad X · Pixhawk 6C · ArduCopter 4.7")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 22.4 90.9)
+		(end 99.6 101.1)
+		(stroke
+			(width 0.01)
+			(type solid)
+			(color 244 246 248 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "04494459-8bd0-4cee-848b-32dd95b85afc")
+	)
+	(polyline
+		(pts
+			(xy 187 96) (xy 187 92.4) (xy 290 92.4)
+		)
+		(stroke
+			(width 1.3)
+			(type solid)
+			(color 181 188 196 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "06c8fdaa-9e2e-4c4a-89c1-b9041e73298b")
+	)
+	(rectangle
+		(start 185.4 130.4)
+		(end 188.6 133.6)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "0afc846c-b39f-47cb-a2c6-76303450d33a")
+	)
+	(rectangle
+		(start 201.4 142.4)
+		(end 204.6 145.6)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "1bd81cf9-30a7-4002-a207-e8a9ff01e84e")
+	)
+	(rectangle
+		(start 193.4 142.4)
+		(end 196.6 145.6)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "242c99ec-5afb-449d-b316-4765ab239849")
+	)
+	(rectangle
+		(start 140.4 54.4)
+		(end 229.6 65.6)
+		(stroke
+			(width 0.01)
+			(type solid)
+			(color 244 246 248 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "2475f3be-31d1-4c7d-8806-df7b4e5c4ef2")
+	)
+	(rectangle
+		(start 185.4 142.4)
+		(end 188.6 145.6)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "298f946c-8eef-49e4-aa46-04904da14147")
+	)
+	(circle
+		(center 29 96)
+		(radius 3.2)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "2f3f78ef-c016-486c-82e1-389868f8ae84")
+	)
+	(circle
+		(center 29 85)
+		(radius 3.2)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "3187fcba-aeaf-47a2-bdf9-738b1222d202")
+	)
+	(polyline
+		(pts
+			(xy 187 72) (xy 187 68.4) (xy 290 68.4)
+		)
+		(stroke
+			(width 1.3)
+			(type solid)
+			(color 181 188 196 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "32a6e702-3f67-4556-bae7-2f953db0b1e0")
+	)
+	(rectangle
+		(start 193.4 70.4)
+		(end 196.6 73.6)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "348f6540-e590-4b53-9b39-58c3d6246579")
+	)
+	(circle
+		(center 29 52)
+		(radius 3.2)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "34958459-bd1f-4b8e-8946-68ea0f9845b2")
+	)
+	(rectangle
+		(start 193.4 118.4)
+		(end 196.6 121.6)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "393c2949-1cfc-45f3-845a-75bbca89a932")
+	)
+	(rectangle
+		(start 140.4 78.4)
+		(end 229.6 89.6)
+		(stroke
+			(width 0.01)
+			(type solid)
+			(color 244 246 248 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "4235dfa3-bb86-4f82-b383-e461f6db52e1")
+	)
+	(circle
+		(center 29 151)
+		(radius 3.2)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "423f5ebf-0d8c-4793-a741-1ce9f9289eef")
+	)
+	(rectangle
+		(start 201.4 58.4)
+		(end 204.6 61.6)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "451a8417-6a9a-4786-8d33-3d1e26155a94")
+	)
+	(rectangle
+		(start 22.4 134.9)
+		(end 99.6 145.1)
+		(stroke
+			(width 0.01)
+			(type solid)
+			(color 244 246 248 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "45fb8bf5-7d88-495e-86bd-8bf717b16545")
+	)
+	(rectangle
+		(start 290 79)
+		(end 400 89)
+		(stroke
+			(width 0.45)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "48b55138-3084-4418-9560-3fed3ccedf2b")
+	)
+	(rectangle
+		(start 185.4 70.4)
+		(end 188.6 73.6)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type color)
+			(color 21 101 192 1)
+		)
+		(uuid "49649473-8314-4367-a95a-4da516ac4e6a")
+	)
+	(rectangle
+		(start 22.4 68.9)
+		(end 99.6 79.1)
+		(stroke
+			(width 0.01)
+			(type solid)
+			(color 244 246 248 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "4a95d1bb-d0eb-4563-982c-8dc662a08593")
+	)
+	(rectangle
+		(start 22 36)
+		(end 100 46)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 21 101 192 1)
+		)
+		(fill
+			(type color)
+			(color 21 101 192 1)
+		)
+		(uuid "5237c710-a899-4ce7-b4a3-db8db6fc27bb")
+	)
+	(rectangle
+		(start 193.4 82.4)
+		(end 196.6 85.6)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "5baf41c0-cda5-4893-9186-7b950e8f2bef")
+	)
+	(rectangle
+		(start 193.4 58.4)
+		(end 196.6 61.6)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "5df5587f-c6a3-4050-bf40-4db44cade8a7")
+	)
+	(rectangle
+		(start 185.4 106.4)
+		(end 188.6 109.6)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type color)
+			(color 21 101 192 1)
+		)
+		(uuid "63e2c201-373c-4c50-afe5-3356922f72ee")
+	)
+	(rectangle
+		(start 201.4 70.4)
+		(end 204.6 73.6)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type color)
+			(color 21 101 192 1)
+		)
+		(uuid "7097c60f-2675-4dd7-9a30-6e296d8bff7b")
+	)
+	(rectangle
+		(start 201.4 82.4)
+		(end 204.6 85.6)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type color)
+			(color 21 101 192 1)
+		)
+		(uuid "7858fda8-691d-4125-b6a2-6ecd17abaf10")
+	)
+	(circle
+		(center 29 63)
+		(radius 3.2)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "78926e5e-a4d0-44d1-a4c1-8a9c32196f2d")
+	)
+	(rectangle
+		(start 22 46)
+		(end 100 158)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 21 101 192 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "7f94581d-1940-4f7f-bfe8-2f9a95729e57")
+	)
+	(circle
+		(center 29 118)
+		(radius 3.2)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "81e17b7d-6071-4015-9312-183c3ec5d37d")
+	)
+	(rectangle
+		(start 140 46)
+		(end 230 158)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 21 101 192 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "87f909a7-016b-4a53-acef-addac692fa98")
+	)
+	(rectangle
+		(start 201.4 118.4)
+		(end 204.6 121.6)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "8e8815aa-f13c-487b-bfc6-7c3a129376b4")
+	)
+	(rectangle
+		(start 22.4 112.9)
+		(end 99.6 123.1)
+		(stroke
+			(width 0.01)
+			(type solid)
+			(color 244 246 248 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "91489492-9f14-4dd5-bd96-64d4c9367ebe")
+	)
+	(rectangle
+		(start 193.4 94.4)
+		(end 196.6 97.6)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "9b0c1cb7-c027-43fb-80df-68ce329895d6")
+	)
+	(circle
+		(center 29 107)
+		(radius 3.2)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9b7ca59b-6e61-4be4-a5ee-ff4aabf728c3")
+	)
+	(polyline
+		(pts
+			(xy 187 84) (xy 187 80.4) (xy 290 80.4)
+		)
+		(stroke
+			(width 1.3)
+			(type solid)
+			(color 181 188 196 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ad37a54d-e07d-4311-8b58-6800c5200ecc")
+	)
+	(rectangle
+		(start 185.4 94.4)
+		(end 188.6 97.6)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type color)
+			(color 21 101 192 1)
+		)
+		(uuid "b06c02d5-90ec-4718-ac5a-4468e57b15df")
+	)
+	(rectangle
+		(start 290 103)
+		(end 400 113)
+		(stroke
+			(width 0.45)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b34ed070-b68d-459c-a238-8ed75c6395ac")
+	)
+	(rectangle
+		(start 140.4 126.4)
+		(end 229.6 137.6)
+		(stroke
+			(width 0.01)
+			(type solid)
+			(color 244 246 248 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "c49da6fa-0817-4321-9b2e-448084eac9f6")
+	)
+	(rectangle
+		(start 185.4 118.4)
+		(end 188.6 121.6)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "c4fbb4d7-a8de-47ca-aed5-3e0da78e3efc")
+	)
+	(rectangle
+		(start 193.4 130.4)
+		(end 196.6 133.6)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "c89c22a3-4ef8-48c6-8610-fdd2fe676437")
+	)
+	(rectangle
+		(start 290 67)
+		(end 400 77)
+		(stroke
+			(width 0.45)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ce0a5197-bb4d-459f-b5bf-73e8e9bbc1ca")
+	)
+	(rectangle
+		(start 201.4 106.4)
+		(end 204.6 109.6)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type color)
+			(color 21 101 192 1)
+		)
+		(uuid "cfd9743a-2e3f-42d8-a212-b797c373ca45")
+	)
+	(rectangle
+		(start 22.4 46.9)
+		(end 99.6 57.1)
+		(stroke
+			(width 0.01)
+			(type solid)
+			(color 244 246 248 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "d3989046-63ef-45de-9d20-2c1b472f1102")
+	)
+	(circle
+		(center 29 74)
+		(radius 3.2)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d9e5a7a2-b5aa-4164-9493-c4561ad37eea")
+	)
+	(rectangle
+		(start 290 91)
+		(end 400 101)
+		(stroke
+			(width 0.45)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e27aa963-aab7-4789-bde9-7f067df2c2ff")
+	)
+	(circle
+		(center 29 129)
+		(radius 3.2)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e2f1c9a0-ce3b-47d5-8a71-79d94070ba1c")
+	)
+	(rectangle
+		(start 140.4 102.4)
+		(end 229.6 113.6)
+		(stroke
+			(width 0.01)
+			(type solid)
+			(color 244 246 248 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "e5844473-0a15-45a7-b1a9-0a893ae9f6b5")
+	)
+	(rectangle
+		(start 193.4 106.4)
+		(end 196.6 109.6)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "e79cf534-ad28-4270-939e-35870804379b")
+	)
+	(rectangle
+		(start 201.4 94.4)
+		(end 204.6 97.6)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type color)
+			(color 21 101 192 1)
+		)
+		(uuid "e7abe5e2-7771-418d-8006-292b56e04bae")
+	)
+	(rectangle
+		(start 185.4 58.4)
+		(end 188.6 61.6)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "eb976b28-44fe-456d-9bb6-0d573ffeb8f0")
+	)
+	(rectangle
+		(start 22 168)
+		(end 400 196.9)
+		(stroke
+			(width 0.3)
+			(type solid)
+			(color 184 194 204 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "ef9d71da-5eac-4874-8e71-3fa650b34aaa")
+	)
+	(rectangle
+		(start 185.4 82.4)
+		(end 188.6 85.6)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type color)
+			(color 21 101 192 1)
+		)
+		(uuid "f2219423-1a07-40aa-80e6-41272cfec629")
+	)
+	(circle
+		(center 29 140)
+		(radius 3.2)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f26a5bd8-4dac-4933-bb0a-bd5518276448")
+	)
+	(polyline
+		(pts
+			(xy 187 108) (xy 187 104.4) (xy 290 104.4)
+		)
+		(stroke
+			(width 1.3)
+			(type solid)
+			(color 181 188 196 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f709fd34-385b-4f7f-85bc-dbb1717c6c9d")
+	)
+	(rectangle
+		(start 201.4 130.4)
+		(end 204.6 133.6)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "fc214fad-b015-4a59-8730-dbf0a112a500")
+	)
+	(rectangle
+		(start 140 36)
+		(end 230 46)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 21 101 192 1)
+		)
+		(fill
+			(type color)
+			(color 21 101 192 1)
+		)
+		(uuid "fe3e06bc-069a-4555-b381-c3044fc2378f")
+	)
+	(text "OUT 6"
+		(exclude_from_sim no)
+		(at 144 120 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.4 3.4)
+				(thickness 0.51)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "01127b92-c5ff-437c-a648-561b82f2fa94")
+	)
+	(text "CH1  SERVO1"
+		(exclude_from_sim no)
+		(at 35 63 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.4 3.4)
+				(thickness 0.51)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "08e2f7d0-70aa-4bff-ae39-557b64f35323")
+	)
+	(text "CH5  SERVO5"
+		(exclude_from_sim no)
+		(at 35 107 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.4 3.4)
+				(thickness 0.51)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "0d5e4198-8e4b-4905-b045-a31b5d6b6af7")
+	)
+	(text "white = signal (S), black = ground (−)"
+		(exclude_from_sim no)
+		(at 290 52 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(italic yes)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "0d982796-f9fe-4a44-ad70-499975e8a9f4")
+	)
+	(text "SERVO1"
+		(exclude_from_sim no)
+		(at 160 60 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.4 2.4)
+				(thickness 0.36)
+				(color 95 107 122 1)
+			)
+			(justify left)
+		)
+		(uuid "0f406849-f638-48fb-9c64-14f59bc4c324")
+	)
+	(text "Front right · CCW prop · XRotor Pro 40A"
+		(exclude_from_sim no)
+		(at 310 96 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "17c07bba-5dd1-4a03-9447-acbb8c99ac30")
+	)
+	(text "SERVO6"
+		(exclude_from_sim no)
+		(at 160 120 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.4 2.4)
+				(thickness 0.36)
+				(color 95 107 122 1)
+			)
+			(justify left)
+		)
+		(uuid "183d69fd-fc0f-4cff-b05b-746fe2693df9")
+	)
+	(text "OUT 3"
+		(exclude_from_sim no)
+		(at 144 84 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.4 3.4)
+				(thickness 0.51)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "1cbf4f3e-1c91-4268-9453-8bad58b1bb89")
+	)
+	(text "green tape"
+		(exclude_from_sim no)
+		(at 120 97.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.5 2.5)
+				(thickness 0.375)
+				(italic yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "1f39e7ed-3003-4d1e-a179-5e6204bfd787")
+	)
+	(text "VDD servo"
+		(exclude_from_sim no)
+		(at 35 52 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.4 3.4)
+				(thickness 0.51)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "206fa028-a149-442e-b5fb-2ce0b0714849")
+	)
+	(text "ESC B"
+		(exclude_from_sim no)
+		(at 293 84 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.4 3.4)
+				(thickness 0.51)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "2914a776-4157-4f1d-8f70-53e95934371a")
+	)
+	(text "1"
+		(exclude_from_sim no)
+		(at 29 52 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "2fb27d7c-75c3-4d6f-9968-817c6792341c")
+	)
+	(text "7"
+		(exclude_from_sim no)
+		(at 29 118 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "3e17b77b-e5de-4273-b5d1-c574da185ace")
+	)
+	(text "Holybro PWM breakout"
+		(exclude_from_sim no)
+		(at 143 41 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.45)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "4012bae3-ee75-4be5-97af-bbbd530b55e1")
+	)
+	(text "OUT 5"
+		(exclude_from_sim no)
+		(at 144 108 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.4 3.4)
+				(thickness 0.51)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "46147cb2-5d54-4b31-9090-846c32ecb9da")
+	)
+	(text "empty"
+		(exclude_from_sim no)
+		(at 210 132 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.4 2.4)
+				(thickness 0.36)
+				(italic yes)
+				(color 95 107 122 1)
+			)
+			(justify left)
+		)
+		(uuid "50bfc7f3-9750-4300-bb0f-c80b902eb166")
+	)
+	(text "CH4  SERVO4"
+		(exclude_from_sim no)
+		(at 35 96 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.4 3.4)
+				(thickness 0.51)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "52feaaf6-8226-4b27-8e6a-2b7238ebbc84")
+	)
+	(text "Expected: SERVO1 = 0, SERVO2 = 34, SERVO3 = 36, SERVO4 = 33, SERVO5 = 35 (inferred, see the top-view page). Confirm with Motor Test."
+		(exclude_from_sim no)
+		(at 25 193.175 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.7 2.7)
+				(thickness 0.405)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "58bf1bfa-65d7-49ae-a006-cb82c8b8ba07")
+	)
+	(text "CH7  SERVO7"
+		(exclude_from_sim no)
+		(at 35 129 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.4 3.4)
+				(thickness 0.51)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "5a232ada-07f9-4b86-a23b-82578a58f801")
+	)
+	(text "seen in photos"
+		(exclude_from_sim no)
+		(at 273 26 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.3 2.3)
+				(thickness 0.345)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "5ed2e176-b425-4a04-b452-253e657417fb")
+	)
+	(text "Rear left · CCW prop · XRotor Pro 40A"
+		(exclude_from_sim no)
+		(at 310 72 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "65147b3c-60a7-45cf-b2d2-7deae2d466b1")
+	)
+	(text "ESC signals: I/O PWM OUT → breakout → ESCs"
+		(exclude_from_sim no)
+		(at 15 21 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 7 7)
+				(thickness 1.05)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "672bc1b5-a457-4b61-a1ac-fe84f6693335")
+	)
+	(text "ESC A"
+		(exclude_from_sim no)
+		(at 293 96 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.4 3.4)
+				(thickness 0.51)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "6ac8c9a1-28e6-42c0-b0b3-fc49f2ceeb95")
+	)
+	(text "SERVO7"
+		(exclude_from_sim no)
+		(at 160 132 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.4 2.4)
+				(thickness 0.36)
+				(color 95 107 122 1)
+			)
+			(justify left)
+		)
+		(uuid "6bc9a1f9-db3f-46b3-a658-33ad50e3bb6d")
+	)
+	(text "CH3  SERVO3"
+		(exclude_from_sim no)
+		(at 35 85 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.4 3.4)
+				(thickness 0.51)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "6f674c90-21bb-4fab-9ff6-a858a8c6dfe4")
+	)
+	(text "Pixhawk 6C · I/O PWM OUT"
+		(exclude_from_sim no)
+		(at 25 41 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.45)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "7192b6b3-8404-4e89-ac78-9228ed86698e")
+	)
+	(text "PWM OUT"
+		(exclude_from_sim no)
+		(at 144 52 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(bold yes)
+				(color 95 107 122 1)
+			)
+			(justify left)
+		)
+		(uuid "71f678a6-85a2-4d6a-81f9-aafb30cf1838")
+	)
+	(text "9"
+		(exclude_from_sim no)
+		(at 29 140 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "75a6e8d4-7aa3-4afd-8bd1-aba629334716")
+	)
+	(text "OUT 4"
+		(exclude_from_sim no)
+		(at 144 96 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.4 3.4)
+				(thickness 0.51)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "7c7135c8-d599-4d86-a306-86dd3244fd65")
+	)
+	(text "OUT 8"
+		(exclude_from_sim no)
+		(at 144 144 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.4 3.4)
+				(thickness 0.51)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "7ec7db10-2451-4592-be81-bf368ee599de")
+	)
+	(text "OUT 1"
+		(exclude_from_sim no)
+		(at 144 60 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.4 3.4)
+				(thickness 0.51)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "805619d8-9efb-472e-889d-8f4abec81dbb")
+	)
+	(text "The XRotor Pro signal lead is a white/black twisted pair: white on S, black on −, + unused (optically isolated ESC)."
+		(exclude_from_sim no)
+		(at 25 183.725 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.7 2.7)
+				(thickness 0.405)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "8c016d23-6e18-4182-9c17-1ffc4c6ed3ff")
+	)
+	(text "verify"
+		(exclude_from_sim no)
+		(at 373 26 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.3 2.3)
+				(thickness 0.345)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "8f9a9e59-e21c-4700-87f9-73f9f330626a")
+	)
+	(text "OUT 2"
+		(exclude_from_sim no)
+		(at 144 72 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.4 3.4)
+				(thickness 0.51)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "903e97b9-ee27-4abc-9da5-3acd441aa788")
+	)
+	(text "S   +   −"
+		(exclude_from_sim no)
+		(at 186 52 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(bold yes)
+				(color 95 107 122 1)
+			)
+			(justify left)
+		)
+		(uuid "98233b17-1fc6-4c62-932a-b715d3946644")
+	)
+	(text "3"
+		(exclude_from_sim no)
+		(at 29 74 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "9b8383e0-00cd-4d06-bc38-5c692b166188")
+	)
+	(text "Notes"
+		(exclude_from_sim no)
+		(at 25 173 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.45)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "9c66e2ea-1f42-4401-bdd3-0c6653d24420")
+	)
+	(text "6"
+		(exclude_from_sim no)
+		(at 29 107 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "9cfa83d2-379d-4330-84f7-acd9f7e5d998")
+	)
+	(text "SERVO3"
+		(exclude_from_sim no)
+		(at 160 84 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.4 2.4)
+				(thickness 0.36)
+				(color 95 107 122 1)
+			)
+			(justify left)
+		)
+		(uuid "a4fdfb1a-9141-4273-831a-5681ba2d3c5e")
+	)
+	(text "from log / DXF"
+		(exclude_from_sim no)
+		(at 323 26 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.3 2.3)
+				(thickness 0.345)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "a7c036bf-93e1-4108-b397-5de4050f32cd")
+	)
+	(text "SERVO2"
+		(exclude_from_sim no)
+		(at 160 72 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.4 2.4)
+				(thickness 0.36)
+				(color 95 107 122 1)
+			)
+			(justify left)
+		)
+		(uuid "aa240704-31f6-4446-8c69-20d9d261403f")
+	)
+	(text "SERVO4"
+		(exclude_from_sim no)
+		(at 160 96 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.4 2.4)
+				(thickness 0.36)
+				(color 95 107 122 1)
+			)
+			(justify left)
+		)
+		(uuid "adb36847-f44c-4703-84e1-c6593dabc6f4")
+	)
+	(text "Breakout OUT n is Pixhawk MAIN output n, so these ESCs are driven by SERVO2–SERVO5. The build log table (SERVO1–4) is out of date."
+		(exclude_from_sim no)
+		(at 25 188.45 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.7 2.7)
+				(thickness 0.405)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "af1a4cad-1ea3-438f-8d6e-f14e16afc212")
+	)
+	(text "ESC D"
+		(exclude_from_sim no)
+		(at 293 108 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.4 3.4)
+				(thickness 0.51)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "b0456f99-15e8-4ec9-b9b0-423c54aefac6")
+	)
+	(text "Front left · CW prop · XRotor Pro 40A"
+		(exclude_from_sim no)
+		(at 310 108 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "b46a637f-11d0-483c-aed9-9df31b08b331")
+	)
+	(text "4"
+		(exclude_from_sim no)
+		(at 29 85 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "bf39e947-69d3-443b-8daf-eb57bff23959")
+	)
+	(text "empty"
+		(exclude_from_sim no)
+		(at 210 60 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.4 2.4)
+				(thickness 0.36)
+				(italic yes)
+				(color 95 107 122 1)
+			)
+			(justify left)
+		)
+		(uuid "c117a420-14aa-410e-9d23-edb01904590c")
+	)
+	(text "SERVO5"
+		(exclude_from_sim no)
+		(at 160 108 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.4 2.4)
+				(thickness 0.36)
+				(color 95 107 122 1)
+			)
+			(justify left)
+		)
+		(uuid "c214851d-7d6c-4f30-a5f2-de5ab4088b43")
+	)
+	(text "CH2  SERVO2"
+		(exclude_from_sim no)
+		(at 35 74 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.4 3.4)
+				(thickness 0.51)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "c3737622-b2dd-494b-abbb-de190a69c7bb")
+	)
+	(text "empty"
+		(exclude_from_sim no)
+		(at 210 120 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.4 2.4)
+				(thickness 0.36)
+				(italic yes)
+				(color 95 107 122 1)
+			)
+			(justify left)
+		)
+		(uuid "c4b24031-7282-4238-8e67-f2278451aa8f")
+	)
+	(text "IMG_0927"
+		(exclude_from_sim no)
+		(at 120 107 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.2 2.2)
+				(thickness 0.33)
+				(italic yes)
+				(color 95 107 122 1)
+			)
+		)
+		(uuid "c4c54fda-b691-46cc-88ff-18314d6bbc4d")
+	)
+	(text "ESC C"
+		(exclude_from_sim no)
+		(at 293 72 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.4 3.4)
+				(thickness 0.51)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "c74b2f3b-6ae3-4dc3-ba3c-7bd0382422c3")
+	)
+	(text "IMG_0907 shows plugs in OUT 2–5 only; OUT 1 and 6–8 are empty. Arm-by-arm trace: IMG_0930–0933, Signal 212118 / 212226."
+		(exclude_from_sim no)
+		(at 25 179 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.7 2.7)
+				(thickness 0.405)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "cd45db3a-edc6-4954-836e-b77340919c6f")
+	)
+	(text "GND"
+		(exclude_from_sim no)
+		(at 35 151 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.4 3.4)
+				(thickness 0.51)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "d7388bea-8f23-406a-87e1-04fc9afed64d")
+	)
+	(text "8"
+		(exclude_from_sim no)
+		(at 29 129 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "d8119f52-a427-4430-a0b0-72eac7b969bb")
+	)
+	(text "empty"
+		(exclude_from_sim no)
+		(at 210 144 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.4 2.4)
+				(thickness 0.36)
+				(italic yes)
+				(color 95 107 122 1)
+			)
+			(justify left)
+		)
+		(uuid "dbd4395f-a1f5-45d9-b7f3-056d63a1afaa")
+	)
+	(text "CH6  SERVO6"
+		(exclude_from_sim no)
+		(at 35 118 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.4 3.4)
+				(thickness 0.51)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "dfbdef82-0161-449f-bc5c-e02bdd7fad4d")
+	)
+	(text "SERVO8"
+		(exclude_from_sim no)
+		(at 160 144 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.4 2.4)
+				(thickness 0.36)
+				(color 95 107 122 1)
+			)
+			(justify left)
+		)
+		(uuid "e21a7fcc-fd27-408d-bb15-331598253ed7")
+	)
+	(text "CH8  SERVO8"
+		(exclude_from_sim no)
+		(at 35 140 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.4 3.4)
+				(thickness 0.51)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "e25ec7d9-5a63-4d39-ab40-abede395e307")
+	)
+	(text "5"
+		(exclude_from_sim no)
+		(at 29 96 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "e65adf28-ee2b-4ef2-aa91-aa4eb1b6d0ea")
+	)
+	(text "Physical socket numbers and the arm each one drives."
+		(exclude_from_sim no)
+		(at 15 28.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.45)
+				(color 95 107 122 1)
+			)
+			(justify left)
+		)
+		(uuid "e74fe807-0487-4265-b410-8e2f41ca2100")
+	)
+	(text "OUT 7"
+		(exclude_from_sim no)
+		(at 144 132 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.4 3.4)
+				(thickness 0.51)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "e91693a8-7e3b-47f1-bfbc-c70bc7db12f6")
+	)
+	(text "Rear right · CW prop · XRotor Pro 40A"
+		(exclude_from_sim no)
+		(at 310 84 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "f4949b23-fccd-45e8-a9d6-9acb73ae1ed3")
+	)
+	(text "10"
+		(exclude_from_sim no)
+		(at 29 151 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "f7fbd02b-91bf-4f42-972d-ba2c9539f2c3")
+	)
+	(text "10-pin harness"
+		(exclude_from_sim no)
+		(at 120 93 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.5 2.5)
+				(thickness 0.375)
+				(italic yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "f9741fe4-16db-4c3a-9bdf-b0e44fbabccf")
+	)
+	(text "2"
+		(exclude_from_sim no)
+		(at 29 63 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "fd500e5e-af19-4fe3-9aa0-3b14fb43ab4d")
+	)
+	(polyline
+		(pts
+			(xy 203 84) (xy 290 84)
+		)
+		(stroke
+			(width 1.3)
+			(type solid)
+			(color 38 50 56 1)
+		)
+		(uuid "103be6df-c842-44ec-be09-d288c2ef1713")
+	)
+	(polyline
+		(pts
+			(xy 203 72) (xy 290 72)
+		)
+		(stroke
+			(width 1.3)
+			(type solid)
+			(color 38 50 56 1)
+		)
+		(uuid "1b64e662-6740-48c6-a698-440b3df75c56")
+	)
+	(polyline
+		(pts
+			(xy 203 108) (xy 290 108)
+		)
+		(stroke
+			(width 1.3)
+			(type solid)
+			(color 38 50 56 1)
+		)
+		(uuid "1f15e6a5-8da2-4291-9637-6de86187088a")
+	)
+	(polyline
+		(pts
+			(xy 203 96) (xy 290 96)
+		)
+		(stroke
+			(width 1.3)
+			(type solid)
+			(color 38 50 56 1)
+		)
+		(uuid "3810a001-db9a-4aba-88f1-f49c533a6b22")
+	)
+	(polyline
+		(pts
+			(xy 355 26) (xy 371 26)
+		)
+		(stroke
+			(width 0.8)
+			(type dot)
+			(color 31 41 51 1)
+		)
+		(uuid "424ce56d-1f97-487f-a89d-5302171d65c2")
+	)
+	(polyline
+		(pts
+			(xy 305 26) (xy 321 26)
+		)
+		(stroke
+			(width 0.8)
+			(type dash)
+			(color 31 41 51 1)
+		)
+		(uuid "4722b308-ddbe-4dbe-a057-64056f3e36a9")
+	)
+	(polyline
+		(pts
+			(xy 15 32) (xy 405 32)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 184 194 204 1)
+		)
+		(uuid "c37544ee-9a9a-4d8b-a9ac-80e88fb6d7fb")
+	)
+	(polyline
+		(pts
+			(xy 255 26) (xy 271 26)
+		)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(uuid "d85278d4-bbb3-4f9a-b13a-194c4150b732")
+	)
+	(polyline
+		(pts
+			(xy 100 102) (xy 140 102)
+		)
+		(stroke
+			(width 3)
+			(type solid)
+			(color 21 101 192 1)
+		)
+		(uuid "dfa6c16a-8237-4a76-a190-4d632cf0f405")
+	)
+)
