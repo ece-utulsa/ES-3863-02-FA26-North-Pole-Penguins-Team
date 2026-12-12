@@ -26,9 +26,11 @@
 - ```--mission``` give mission a name for flight log
 
 ## Local Forwarding
-- To connect with QGC: ```mavproxy.py --master=/dev/ttyACM0 --baudrate 115200 --out 127.0.0.1:14550```
+- To connect with QGC: ```mavproxy.py --master=/dev/ttyUSB0 --baudrate 460800 --out 127.0.0.1:14550```
 - or use shortcut: ```mavproxy.py --out 127.0.0.1:14550```
 - open the ground station software and select a UDP connection on port 14550.
+- make sure Baud Rate is correct
+- if not working, use ```ls /dev``` to check USB connection
 
 ## To watch optitrack location (not in MAVProxy):
 - (make sure you have correct NATNET version)
@@ -45,7 +47,7 @@ python3 PythonSample.py
 module load optitrack
 optitrack set server 192.168.1.10
 optitrack set client 192.168.1.240
-optitrack set obj_id 1
+optitrack set obj_id 24
 optitrack set multicast False
 optitrack set print_lv 0
 optitrack start
@@ -57,6 +59,7 @@ AP: EKF3 IMU0 tilt alignment complete
 AP: EKF3 IMU0 yaw aligned
 AP: EKF3 IMU1 yaw aligned
 ```
+- If not working: check wifi
 
 ## To set origin after starting Optitrack:
 ``` setorigin LAT LONG ALT ```
