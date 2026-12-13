@@ -76,6 +76,9 @@ Related: `motor-spin-troubleshooting.md`
 - Once we messed up prearm check stuff, the motive data stopped going through
 - TO DO; get motive data working again!
 
+### Dec 11: Autonomy with Sam
+- Changed baud rate of radios from 57600 to 115200
+
 ## Current configuration
 
 ### Wiring
