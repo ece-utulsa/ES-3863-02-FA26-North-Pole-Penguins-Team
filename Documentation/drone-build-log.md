@@ -78,6 +78,15 @@ Related: `motor-spin-troubleshooting.md`
 
 ### Dec 11: Autonomy with Sam
 - Changed baud rate of radios from 57600 to 115200
+- Switched to new speedier radios
+- Changed baud rate to 460800
+- Plus a lot of other stuff, see Sam's log in same folder
+
+### Dec 12: Continuing our dreams of autonomy
+- Had drone motor problems, but Nick fixed them mechanically
+- Set up a simple guided mission where it should've just gone up 2 meters, but it went up uncontrollabely until we switched to manual and rescued it. Error message was: ```AP: Terrain: clamping offset -239 to -30``` 
+- We did not tighten the props again, so when we tried to fly it manually it crashed.
+- Apparently the drone thought its origin altitude is 239m.
 
 ## Current configuration
 
