@@ -1,0 +1,815 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "8b8fc614-3eeb-4b74-aa75-8e6bc047aa95")
+	(paper "A3")
+	(title_block
+		(title "Penguin Drone Wiring Diagram")
+		(date "2026-12-10")
+		(rev "2")
+		(company "North Pole Penguins · ES-3863-02")
+		(comment 1 "PPM/SBUS RC ← FrSky X8R")
+		(comment 2 "Quad X · Pixhawk 6C · ArduCopter 4.7")
+	)
+	(lib_symbols)
+	(circle
+		(center 47 99)
+		(radius 3.4)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "017c3732-c32c-4fd3-a2ae-9424b7a185e0")
+	)
+	(circle
+		(center 358 60)
+		(radius 3.4)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0fa72d0d-ff7d-4ba2-a063-fad9370451fc")
+	)
+	(rectangle
+		(start 40.4 79.9)
+		(end 134.6 92.1)
+		(stroke
+			(width 0.01)
+			(type solid)
+			(color 244 246 248 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "198a865a-5f62-4b3e-b2ca-2b268f5473aa")
+	)
+	(rectangle
+		(start 40.4 53.9)
+		(end 134.6 66.1)
+		(stroke
+			(width 0.01)
+			(type solid)
+			(color 244 246 248 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "1e83e174-cfa7-4bfd-9056-9b71be49ec30")
+	)
+	(rectangle
+		(start 40.4 105.9)
+		(end 134.6 118.1)
+		(stroke
+			(width 0.01)
+			(type solid)
+			(color 244 246 248 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "4f1385af-15ab-40a3-b1d9-11e2b4cb038b")
+	)
+	(rectangle
+		(start 270 42)
+		(end 365 52)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 184 134 11 1)
+		)
+		(fill
+			(type color)
+			(color 184 134 11 1)
+		)
+		(uuid "5b6e2be9-681f-4e41-9237-077d51a294fa")
+	)
+	(rectangle
+		(start 40 42)
+		(end 135 52)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 184 134 11 1)
+		)
+		(fill
+			(type color)
+			(color 184 134 11 1)
+		)
+		(uuid "5e7cd6a1-9df8-4e51-85f0-fb6ad50f2f64")
+	)
+	(circle
+		(center 358 112)
+		(radius 3.4)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "6a5c10ef-9328-4261-aac5-7b228c119f3e")
+	)
+	(circle
+		(center 358 73)
+		(radius 3.4)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "6efb88a5-cd11-447f-b573-4301ee36df36")
+	)
+	(rectangle
+		(start 40 137)
+		(end 365 166.6)
+		(stroke
+			(width 0.3)
+			(type solid)
+			(color 184 194 204 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "7074174a-585b-4b67-9adc-813bf57e080a")
+	)
+	(rectangle
+		(start 270.4 105.9)
+		(end 364.6 118.1)
+		(stroke
+			(width 0.01)
+			(type solid)
+			(color 244 246 248 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "74f59c47-285f-4516-a286-3f6a0d410dd5")
+	)
+	(circle
+		(center 47 86)
+		(radius 3.4)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "7f091d5c-38c4-447a-9ed8-ec5066f6869a")
+	)
+	(rectangle
+		(start 270.4 53.9)
+		(end 364.6 66.1)
+		(stroke
+			(width 0.01)
+			(type solid)
+			(color 244 246 248 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "948a3bbe-daf0-4e70-8ed0-39bd943ab5bd")
+	)
+	(circle
+		(center 47 60)
+		(radius 3.4)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9bb937b2-59ae-40e7-bfbb-47afe275f83d")
+	)
+	(circle
+		(center 47 73)
+		(radius 3.4)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b05c5884-e85e-40ab-b5fa-c98002187854")
+	)
+	(rectangle
+		(start 40 52)
+		(end 135 127)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 184 134 11 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b322beed-1840-4407-a002-885c91a2222f")
+	)
+	(rectangle
+		(start 270.4 79.9)
+		(end 364.6 92.1)
+		(stroke
+			(width 0.01)
+			(type solid)
+			(color 244 246 248 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "b365e1da-2704-41fc-83c6-7bbc4ba7725f")
+	)
+	(circle
+		(center 47 112)
+		(radius 3.4)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b6d6e4bd-a254-4e29-9dbb-50745b9d5423")
+	)
+	(rectangle
+		(start 270 52)
+		(end 365 127)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 184 134 11 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d0052fa0-4e78-4827-a2b8-487b92b1ecef")
+	)
+	(text "PPM/SBUS RC ← FrSky X8R"
+		(exclude_from_sim no)
+		(at 15 21 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 7 7)
+				(thickness 1.05)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "0d14d50a-5f58-4eb4-96e2-821c6e7b4b20")
+	)
+	(text "RSSI in"
+		(exclude_from_sim no)
+		(at 53 86 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.6 3.6)
+				(thickness 0.54)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "11ba5535-53c7-41db-8e55-be75340c8a08")
+	)
+	(text "2"
+		(exclude_from_sim no)
+		(at 47 73 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "1e154fae-e92b-420e-97a2-d40459b6116f")
+	)
+	(text "yellow"
+		(exclude_from_sim no)
+		(at 202.5 70.4 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.5 2.5)
+				(thickness 0.375)
+				(italic yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "3bce9c54-3228-43af-8dcc-0e6e782bf220")
+	)
+	(text ""
+		(exclude_from_sim no)
+		(at 273 86 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.6 3.6)
+				(thickness 0.54)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "3f1e039b-973b-47c2-9dab-d193ae2f6272")
+	)
+	(text "SBUS out"
+		(exclude_from_sim no)
+		(at 273 73 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.6 3.6)
+				(thickness 0.54)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "451e02e1-028c-4cab-a4b3-d5639b180719")
+	)
+	(text "+5 V"
+		(exclude_from_sim no)
+		(at 273 60 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.6 3.6)
+				(thickness 0.54)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "5cd0277e-bc83-4fe1-ae6f-cce0b25a7364")
+	)
+	(text ""
+		(exclude_from_sim no)
+		(at 273 99 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.6 3.6)
+				(thickness 0.54)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "5de0287a-aaeb-4db7-8e86-35da98b58226")
+	)
+	(text "4"
+		(exclude_from_sim no)
+		(at 47 99 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "5f3efa12-dff4-44be-9ce0-afb90b45397c")
+	)
+	(text "+5 V"
+		(exclude_from_sim no)
+		(at 53 60 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.6 3.6)
+				(thickness 0.54)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "5f52ad1e-0d7f-4bda-985e-4178760971dd")
+	)
+	(text "Pilot receiver, SBUS."
+		(exclude_from_sim no)
+		(at 15 28.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.45)
+				(color 95 107 122 1)
+			)
+			(justify left)
+		)
+		(uuid "619f87b8-e8ea-4605-b781-69e957be88e9")
+	)
+	(text "not connected"
+		(exclude_from_sim no)
+		(at 53 99 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.6 3.6)
+				(thickness 0.54)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "61afde80-bbbc-4977-9e2d-d9b74be88a49")
+	)
+	(text "−"
+		(exclude_from_sim no)
+		(at 358 112 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "6a84fd36-d680-4c1b-98cf-dce5f8e95aa3")
+	)
+	(text "red"
+		(exclude_from_sim no)
+		(at 202.5 57.4 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.5 2.5)
+				(thickness 0.375)
+				(italic yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "6fa09cb6-ee00-41f2-8dc3-f8918c80e882")
+	)
+	(text "Pixhawk 6C · PPM/SBUS RC"
+		(exclude_from_sim no)
+		(at 43 47 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.4 3.4)
+				(thickness 0.51)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "71d4022e-1e53-4751-afd8-68ff4dc5c189")
+	)
+	(text "Colours and positions are from photos; continuity was not measured."
+		(exclude_from_sim no)
+		(at 43 157.8 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "8fdbe337-a33b-44ec-98f5-c6a22235ec64")
+	)
+	(text "GND"
+		(exclude_from_sim no)
+		(at 53 112 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.6 3.6)
+				(thickness 0.54)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "933125ac-1e7d-4ab3-94d4-a9b5feb6c655")
+	)
+	(text "PPM / SBUS in"
+		(exclude_from_sim no)
+		(at 53 73 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.6 3.6)
+				(thickness 0.54)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "99de0e61-df75-48ca-be6a-d01473499fc7")
+	)
+	(text "header to Pixhawk PPM/SBUS RC. Pixhawk pins 3 and 4 are empty in IMG_0923."
+		(exclude_from_sim no)
+		(at 43 152.9 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "9ef1bf64-838e-42e2-878d-e5ea44f3b380")
+	)
+	(text "from log / DXF"
+		(exclude_from_sim no)
+		(at 323 26 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.3 2.3)
+				(thickness 0.345)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "a8d2bbf5-bd92-4a5e-8d2a-277ef0bcfb91")
+	)
+	(text "X8R bound D16, SBUS out, failsafe = No pulses (Oct 13 log)."
+		(exclude_from_sim no)
+		(at 43 162.7 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "ac4cf5ee-ae8f-403f-be69-026f1473770d")
+	)
+	(text "black"
+		(exclude_from_sim no)
+		(at 202.5 109.4 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.5 2.5)
+				(thickness 0.375)
+				(italic yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "acbd9645-0008-4bd8-b1f4-af0e17961981")
+	)
+	(text "seen in photos"
+		(exclude_from_sim no)
+		(at 273 26 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.3 2.3)
+				(thickness 0.345)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "b2fd3837-7179-4347-8d7d-618594b46113")
+	)
+	(text "+"
+		(exclude_from_sim no)
+		(at 358 60 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "b3cdbd83-9147-4574-b891-c829289afaeb")
+	)
+	(text "3"
+		(exclude_from_sim no)
+		(at 47 86 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "b583b7ff-cc7d-4078-aec3-8641ab308ebc")
+	)
+	(text "IMG_0923–0926 trace the green-taped red / yellow / black harness from the X8R SBUS"
+		(exclude_from_sim no)
+		(at 43 148 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "c1db6a55-26b3-499e-b637-0a24918c7107")
+	)
+	(text "verify"
+		(exclude_from_sim no)
+		(at 373 26 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.3 2.3)
+				(thickness 0.345)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "c94e878c-40f4-4bfc-a5e2-7cf13d7beef8")
+	)
+	(text "5"
+		(exclude_from_sim no)
+		(at 47 112 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "cce5af65-4ad4-4cb5-9893-326497a5fa7d")
+	)
+	(text "1"
+		(exclude_from_sim no)
+		(at 47 60 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "d59f7bba-d59e-4bad-aaba-339033865151")
+	)
+	(text "FrSky X8R · SBUS port"
+		(exclude_from_sim no)
+		(at 273 47 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.4 3.4)
+				(thickness 0.51)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "d9a3b4d6-f938-4206-93f1-05239681f8ea")
+	)
+	(text "GND"
+		(exclude_from_sim no)
+		(at 273 112 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.6 3.6)
+				(thickness 0.54)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "edd411f2-3dd8-477f-aaf6-6ab6f412f58b")
+	)
+	(text "S"
+		(exclude_from_sim no)
+		(at 358 73 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+		)
+		(uuid "f6a0b409-290d-4002-ac6b-e3ae63735bd5")
+	)
+	(text "Notes"
+		(exclude_from_sim no)
+		(at 43 142 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.45)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "fd28c4c5-4399-47ba-990b-4f553069fd58")
+	)
+	(polyline
+		(pts
+			(xy 135 60) (xy 270 60)
+		)
+		(stroke
+			(width 1.5)
+			(type solid)
+			(color 211 47 47 1)
+		)
+		(uuid "40e29c19-539e-4410-b47a-195e6a6af393")
+	)
+	(polyline
+		(pts
+			(xy 305 26) (xy 321 26)
+		)
+		(stroke
+			(width 0.8)
+			(type dash)
+			(color 31 41 51 1)
+		)
+		(uuid "444e6b19-1cb0-4f88-a17a-4a66fa70ed89")
+	)
+	(polyline
+		(pts
+			(xy 15 32) (xy 405 32)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 184 194 204 1)
+		)
+		(uuid "7785c25c-3ed2-4323-a56c-f505042bef3f")
+	)
+	(polyline
+		(pts
+			(xy 135 112) (xy 270 112)
+		)
+		(stroke
+			(width 1.5)
+			(type solid)
+			(color 38 50 56 1)
+		)
+		(uuid "7bc69052-6f66-4184-b4b1-35ccc1cf831c")
+	)
+	(polyline
+		(pts
+			(xy 255 26) (xy 271 26)
+		)
+		(stroke
+			(width 0.8)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(uuid "a8ca64b2-3de1-45dd-b934-5bfa3377501e")
+	)
+	(polyline
+		(pts
+			(xy 135 73) (xy 270 73)
+		)
+		(stroke
+			(width 1.5)
+			(type solid)
+			(color 230 184 0 1)
+		)
+		(uuid "b31c1770-f8d7-4b8b-ad9d-1ede0e666383")
+	)
+	(polyline
+		(pts
+			(xy 355 26) (xy 371 26)
+		)
+		(stroke
+			(width 0.8)
+			(type dot)
+			(color 31 41 51 1)
+		)
+		(uuid "e61592b3-f053-4c78-9fac-169ba81c761d")
+	)
+)

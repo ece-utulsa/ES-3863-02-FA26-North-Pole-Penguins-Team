@@ -1,0 +1,923 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "d2166eb3-f150-425b-9f75-4288d5476f95")
+	(paper "A3")
+	(title_block
+		(title "Penguin Drone Wiring Diagram")
+		(date "2026-12-10")
+		(rev "2")
+		(company "North Pole Penguins · ES-3863-02")
+		(comment 1 "Verification status")
+		(comment 2 "Quad X · Pixhawk 6C · ArduCopter 4.7")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 15 133)
+		(end 405 143)
+		(stroke
+			(width 0.01)
+			(type solid)
+			(color 244 246 248 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "22bfee44-2d62-49d8-9372-2716b28ea749")
+	)
+	(rectangle
+		(start 15 172)
+		(end 405 195.65)
+		(stroke
+			(width 0.3)
+			(type solid)
+			(color 184 194 204 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "2a3b7655-1cf7-4acc-8930-cfe9bbe14e57")
+	)
+	(rectangle
+		(start 15 53)
+		(end 405 63)
+		(stroke
+			(width 0.01)
+			(type solid)
+			(color 244 246 248 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "40379f57-e9d0-4439-b1b7-69472e45aa6c")
+	)
+	(rectangle
+		(start 15 44)
+		(end 405 52)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 31 41 51 1)
+		)
+		(fill
+			(type color)
+			(color 31 41 51 1)
+		)
+		(uuid "5a3408ca-1a46-4799-a3ef-a4603564e410")
+	)
+	(rectangle
+		(start 15 93)
+		(end 405 103)
+		(stroke
+			(width 0.01)
+			(type solid)
+			(color 244 246 248 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "600d3244-9475-49fa-a26f-c42686659204")
+	)
+	(rectangle
+		(start 15 153)
+		(end 405 163)
+		(stroke
+			(width 0.01)
+			(type solid)
+			(color 244 246 248 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "642253c8-a127-445a-933d-6a1c62766274")
+	)
+	(rectangle
+		(start 15 73)
+		(end 405 83)
+		(stroke
+			(width 0.01)
+			(type solid)
+			(color 244 246 248 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "86546f72-6de9-4965-a1ff-ab54ca560eaa")
+	)
+	(rectangle
+		(start 15 113)
+		(end 405 123)
+		(stroke
+			(width 0.01)
+			(type solid)
+			(color 244 246 248 1)
+		)
+		(fill
+			(type color)
+			(color 244 246 248 1)
+		)
+		(uuid "e945fd92-bc53-46e4-8d24-2c139b00bf49")
+	)
+	(text "Green-taped 10-pin harness (IMG_0927)"
+		(exclude_from_sim no)
+		(at 129 88 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "05f12689-1b6c-433d-85b7-7041aaabd8c0")
+	)
+	(text "White-sleeved cable (IMG_0924, Signal 204913)"
+		(exclude_from_sim no)
+		(at 129 138 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "12eae3c5-bd80-40c6-a02a-007ffc8201c0")
+	)
+	(text "Motor Test A–D, props off"
+		(exclude_from_sim no)
+		(at 272 98 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 95 107 122 1)
+			)
+			(justify left)
+		)
+		(uuid "1c846d4e-09a2-49ac-9a5c-ab8b4c87f75c")
+	)
+	(text "Black-wire pin order"
+		(exclude_from_sim no)
+		(at 272 138 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 95 107 122 1)
+			)
+			(justify left)
+		)
+		(uuid "1d036682-7dd2-4ada-9bfa-bc0a4547e2d8")
+	)
+	(text "● VERIFY"
+		(exclude_from_sim no)
+		(at 109 118 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.3 2.3)
+				(thickness 0.345)
+				(bold yes)
+				(color 199 119 0 1)
+			)
+			(justify left)
+		)
+		(uuid "250a2f53-6304-46a0-a3c3-15bcb49ecbdd")
+	)
+	(text "X8R SBUS → PPM/SBUS RC"
+		(exclude_from_sim no)
+		(at 17 128 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "25862378-d5b5-4df5-8767-cc4545e21ac4")
+	)
+	(text "What the photos confirm, what comes from documents, and what still needs a check."
+		(exclude_from_sim no)
+		(at 15 28.5 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.45)
+				(color 95 107 122 1)
+			)
+			(justify left)
+		)
+		(uuid "2db54aaf-9d6d-4d8d-9956-4e24eda6d017")
+	)
+	(text "GPIO 50 from Dec 7 log; FMU plug visible"
+		(exclude_from_sim no)
+		(at 129 148 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "2f5f5887-5365-418f-8f01-275543e40e19")
+	)
+	(text "Trace far end; confirm BATT pins"
+		(exclude_from_sim no)
+		(at 272 68 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 95 107 122 1)
+			)
+			(justify left)
+		)
+		(uuid "312d4d41-1f61-4be7-a177-1564d15496d2")
+	)
+	(text "I/O PWM OUT → breakout PWM IN"
+		(exclude_from_sim no)
+		(at 17 88 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "373d560c-bd6c-48b1-9d38-c1699726b9e6")
+	)
+	(text "–"
+		(exclude_from_sim no)
+		(at 272 128 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 95 107 122 1)
+			)
+			(justify left)
+		)
+		(uuid "45879b92-b9b5-45a5-b73c-b1385e8071aa")
+	)
+	(text "Spin direction check per arm"
+		(exclude_from_sim no)
+		(at 272 118 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 95 107 122 1)
+			)
+			(justify left)
+		)
+		(uuid "4bcfa1d5-5be5-4ba7-8fc3-ea68b41200d3")
+	)
+	(text "Inferred from the wiring; log table is stale"
+		(exclude_from_sim no)
+		(at 129 108 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "54da34da-1645-4d8d-a8b5-7adf6ada3ad6")
+	)
+	(text "Evidence"
+		(exclude_from_sim no)
+		(at 129 48 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "58464bab-41d7-4f70-99b6-ceb9038f6ec0")
+	)
+	(text "● VERIFY"
+		(exclude_from_sim no)
+		(at 109 108 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.3 2.3)
+				(thickness 0.345)
+				(bold yes)
+				(color 199 119 0 1)
+			)
+			(justify left)
+		)
+		(uuid "61c2874e-d77a-4f4d-8e23-5d3938f0ef4b")
+	)
+	(text "Battery → PDB-HEX → 4 ESC power leads"
+		(exclude_from_sim no)
+		(at 17 58 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "680a5742-8472-4ca4-8dd1-9bb172ed4f99")
+	)
+	(text "Relay IN ← FMU PWM OUT CH1"
+		(exclude_from_sim no)
+		(at 17 148 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "70a29eac-64dd-4350-abba-754dd5feca76")
+	)
+	(text "PHOTO = both ends seen in the photos.   DOC = taken from the build log or team DXF; route hidden.   VERIFY = inferred or contradicted; check before relying on it."
+		(exclude_from_sim no)
+		(at 18 183 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "7295b41a-c82f-4f2b-a251-aeb17c949988")
+	)
+	(text "● PHOTO"
+		(exclude_from_sim no)
+		(at 109 128 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.3 2.3)
+				(thickness 0.345)
+				(bold yes)
+				(color 46 125 50 1)
+			)
+			(justify left)
+		)
+		(uuid "73a58e08-f59e-40c4-9e93-18f46e44a79c")
+	)
+	(text "Team DXF only"
+		(exclude_from_sim no)
+		(at 129 158 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "768463f6-4b4b-4771-93ff-6aee8191aeac")
+	)
+	(text "● VERIFY"
+		(exclude_from_sim no)
+		(at 109 148 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.3 2.3)
+				(thickness 0.345)
+				(bold yes)
+				(color 199 119 0 1)
+			)
+			(justify left)
+		)
+		(uuid "769e42c2-fe45-4593-9860-f9eb15327c44")
+	)
+	(text "Lift the top plate, photograph PDB pads"
+		(exclude_from_sim no)
+		(at 272 58 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 95 107 122 1)
+			)
+			(justify left)
+		)
+		(uuid "76dee0fd-74fb-4178-a755-09a387ca072f")
+	)
+	(text "Connection"
+		(exclude_from_sim no)
+		(at 17 48 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "77f61902-fcaf-4dda-90fc-6163e4c619e6")
+	)
+	(text "IMG_0907, 0930–0933, Signal 212118/212226"
+		(exclude_from_sim no)
+		(at 129 98 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "780730e6-8fcc-4c05-b363-7d4e7f525e7e")
+	)
+	(text "PM02 battery-side tap"
+		(exclude_from_sim no)
+		(at 17 78 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "86c1d014-e259-4221-a1e5-3fec293d9318")
+	)
+	(text "Photograph PM02 input and XT60s"
+		(exclude_from_sim no)
+		(at 272 78 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 95 107 122 1)
+			)
+			(justify left)
+		)
+		(uuid "8acaf88b-209d-4490-b7d8-6686f9394222")
+	)
+	(text "Verification status"
+		(exclude_from_sim no)
+		(at 15 21 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 7 7)
+				(thickness 1.05)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "8ad3d24c-859e-4334-a8f6-2adcbd67f2a4")
+	)
+	(text "ESC → motor phase order"
+		(exclude_from_sim no)
+		(at 17 118 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "8b99d50c-426e-4aab-a26b-a69975150514")
+	)
+	(text "● DOC"
+		(exclude_from_sim no)
+		(at 109 158 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.3 2.3)
+				(thickness 0.345)
+				(bold yes)
+				(color 21 101 192 1)
+			)
+			(justify left)
+		)
+		(uuid "8f91256b-3fa9-4c9c-aa50-5aee53ad8801")
+	)
+	(text "Status"
+		(exclude_from_sim no)
+		(at 109 48 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "9c4665ab-f1de-443a-b995-3e2ae6314901")
+	)
+	(text "How to close it"
+		(exclude_from_sim no)
+		(at 272 48 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "9d4c21da-746e-4f68-b378-db593428307a")
+	)
+	(text "● PHOTO"
+		(exclude_from_sim no)
+		(at 109 98 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.3 2.3)
+				(thickness 0.345)
+				(bold yes)
+				(color 46 125 50 1)
+			)
+			(justify left)
+		)
+		(uuid "a1915771-137c-4537-af62-1b07d915ad68")
+	)
+	(text "● DOC"
+		(exclude_from_sim no)
+		(at 109 58 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.3 2.3)
+				(thickness 0.345)
+				(bold yes)
+				(color 21 101 192 1)
+			)
+			(justify left)
+		)
+		(uuid "a4673988-7335-40cd-80af-fd30a49ff4e1")
+	)
+	(text "Trace the white/striped jumper"
+		(exclude_from_sim no)
+		(at 272 148 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 95 107 122 1)
+			)
+			(justify left)
+		)
+		(uuid "aad1b98d-b34c-46dd-ba0c-dc36a643ccb0")
+	)
+	(text "Not visible"
+		(exclude_from_sim no)
+		(at 129 78 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "ae6c63c4-7778-4e46-baef-ec45a5b2748e")
+	)
+	(text "● VERIFY"
+		(exclude_from_sim no)
+		(at 109 78 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.3 2.3)
+				(thickness 0.345)
+				(bold yes)
+				(color 199 119 0 1)
+			)
+			(justify left)
+		)
+		(uuid "b17d6583-7234-4968-9278-f51c17357c34")
+	)
+	(text "Photograph relay terminals, meter 5 V / 12 V"
+		(exclude_from_sim no)
+		(at 272 158 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 95 107 122 1)
+			)
+			(justify left)
+		)
+		(uuid "b6b824b2-6a18-4cce-b40d-e2aacb9725a3")
+	)
+	(text "Plug in POWER2, POWER1 empty (IMG_0906/0908/0923)"
+		(exclude_from_sim no)
+		(at 129 68 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "b6e675cf-71bd-4162-b445-55366b221525")
+	)
+	(text "● PHOTO"
+		(exclude_from_sim no)
+		(at 109 88 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.3 2.3)
+				(thickness 0.345)
+				(bold yes)
+				(color 46 125 50 1)
+			)
+			(justify left)
+		)
+		(uuid "b92a7d40-f08c-4f24-80f5-c69d03ef9939")
+	)
+	(text "Red/yellow/black, green tape (IMG_0923–0926)"
+		(exclude_from_sim no)
+		(at 129 128 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "bd9989d1-0628-4208-90b4-0a5c3039d7ce")
+	)
+	(text "● PHOTO"
+		(exclude_from_sim no)
+		(at 109 138 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.3 2.3)
+				(thickness 0.345)
+				(bold yes)
+				(color 46 125 50 1)
+			)
+			(justify left)
+		)
+		(uuid "c04ac6df-c6ea-4c66-ac31-97bf92b359d3")
+	)
+	(text "Bullet joins only (IMG_0919–0922)"
+		(exclude_from_sim no)
+		(at 129 118 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "d11b9d6a-cab7-4d2b-97d9-c105fa98f45a")
+	)
+	(text "SERVO2–5 motor functions"
+		(exclude_from_sim no)
+		(at 17 108 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "d1533d9b-abc1-4be5-89e5-6ad174d3036f")
+	)
+	(text "Relay VCC/GND, COM/NO, magnet"
+		(exclude_from_sim no)
+		(at 17 158 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "d66e8b03-20ab-4a0d-af02-ced68cd7a646")
+	)
+	(text "SiK radio → TELEM1"
+		(exclude_from_sim no)
+		(at 17 138 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "d70122d8-190e-4dfd-b9d7-8d672efa7b36")
+	)
+	(text "● PHOTO"
+		(exclude_from_sim no)
+		(at 109 68 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.3 2.3)
+				(thickness 0.345)
+				(bold yes)
+				(color 46 125 50 1)
+			)
+			(justify left)
+		)
+		(uuid "d87fd66e-d6f7-4e1e-be33-ca57bb110fef")
+	)
+	(text "PM02 → Pixhawk POWER2"
+		(exclude_from_sim no)
+		(at 17 68 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "dc403d19-85c7-4250-a33f-4e93c8a2325e")
+	)
+	(text "–"
+		(exclude_from_sim no)
+		(at 272 88 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 95 107 122 1)
+			)
+			(justify left)
+		)
+		(uuid "dd14c7d5-6168-421d-8f8e-8e783977ac5b")
+	)
+	(text "Build log; leads seen going below the top plate (IMG_0927–0929)"
+		(exclude_from_sim no)
+		(at 129 58 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "e595d4c6-21bb-4bad-a091-a7e54b1e1640")
+	)
+	(text "Holybro Pixhawk 6C port reference (docs.holybro.com); ArduPilot Pixhawk 6C page (GPIO 50–55 = FMU PWM 1–6)."
+		(exclude_from_sim no)
+		(at 18 192.1 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "ec1d1a7b-86c1-45fb-bf02-df3831b5f7ac")
+	)
+	(text "Breakout OUT 2–5 → ESC A–D"
+		(exclude_from_sim no)
+		(at 17 98 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.8 2.8)
+				(thickness 0.42)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "f088109a-5219-49f1-81da-7fb77681009c")
+	)
+	(text "Read params in Mission Planner"
+		(exclude_from_sim no)
+		(at 272 108 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 95 107 122 1)
+			)
+			(justify left)
+		)
+		(uuid "f59bd2f0-7702-4a94-a754-2c42490d3c26")
+	)
+	(text "Key"
+		(exclude_from_sim no)
+		(at 18 177 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3 3)
+				(thickness 0.45)
+				(bold yes)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "f6d7b94b-6eab-4fb6-a0b4-4f719f82f7cb")
+	)
+	(text "Sources: team repo Documentation/drone-build-log.md, Electrical/electromagnet_wiring (DXF), prop_orientation.png;"
+		(exclude_from_sim no)
+		(at 18 187.55 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.6 2.6)
+				(thickness 0.39)
+				(color 31 41 51 1)
+			)
+			(justify left)
+		)
+		(uuid "fbb6cac4-a667-4d90-bda1-dd5768338d40")
+	)
+	(polyline
+		(pts
+			(xy 15 32) (xy 405 32)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 184 194 204 1)
+		)
+		(uuid "add12193-09e8-42b1-bc8e-90e7565c383f")
+	)
+)

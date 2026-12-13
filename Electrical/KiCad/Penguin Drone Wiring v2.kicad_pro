@@ -257,7 +257,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "Penguin_Wiring_v4.kicad_pro",
+    "filename": "Penguin Drone Wiring v2.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -411,23 +411,23 @@
       "operating_point_overlay_v_range": "~V",
       "overbar_offset_ratio": 1.23,
       "pin_symbol_size": 25.0,
-      "text_offset_ratio": 0.44
+      "text_offset_ratio": 0.15
     },
     "legacy_lib_dir": "",
     "legacy_lib_list": [],
     "meta": {
       "version": 1
     },
-    "page_layout_descr_file": "Penguin.kicad_wks",
+    "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
     "subpart_first_id": 65,
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "Penguin_Wiring_v4.kicad_sch",
-        "name": "Penguin_Wiring_v4",
-        "uuid": "4c94e0bd-6e1d-5580-b167-752d16979c3f"
+        "filename": "Penguin Drone Wiring v2.kicad_sch",
+        "name": "Penguin Drone Wiring v2",
+        "uuid": "74ae40a9-5a3a-4333-8b97-8f5f1165a79a"
       }
     ],
     "used_designators": "",
@@ -435,52 +435,40 @@
   },
   "sheets": [
     [
-      "4c94e0bd-6e1d-5580-b167-752d16979c3f",
-      "Penguin_Wiring_v4"
+      "74ae40a9-5a3a-4333-8b97-8f5f1165a79a",
+      "Penguin Drone Wiring v2"
     ],
     [
-      "1423389f-8fcb-56bc-a342-26c9e04591ea",
-      "02   Airframe and arm map"
+      "53fe0ea2-2950-453a-9876-f58a6bc6ff88",
+      "2 Top view and arm map"
     ],
     [
-      "fea82289-d70f-53de-9168-d7b521798114",
-      "03   Pixhawk port map"
+      "d77ce747-048c-4d03-ac14-175220722d4f",
+      "3 Pixhawk 6C port usage"
     ],
     [
-      "ab265327-4fc2-5d27-82b0-77c502505ae9",
-      "04   Propulsion power"
+      "bd5517bc-1c81-44af-9418-63ea760e2023",
+      "4 POWER2 ← PM02"
     ],
     [
-      "fe442e5b-4d26-525f-ba71-957c90bbf9d1",
-      "05   POWER2 and PM02"
+      "b1ef935a-129c-46e3-ab88-dad834e41687",
+      "5 TELEM1 ↔ SiK radio"
     ],
     [
-      "2f303e29-7b33-59fa-a348-8e34752f39ca",
-      "06   PWM breakout"
+      "197628e7-ee18-432e-9b75-b35de10ddd2a",
+      "6 PPM/SBUS RC ← FrSky X8R"
     ],
     [
-      "07d72f8d-6265-5038-9817-c90a4145a07a",
-      "07   X8R receiver"
+      "a396d2fb-ef8b-465e-9ec2-e8b5771cbc61",
+      "7 ESC signals: I/O PWM OUT → breakout → ESCs"
     ],
     [
-      "d6b5ec65-c5b2-56a0-861c-645294322dd9",
-      "08   SiK telemetry"
+      "7152fa0b-e83e-4582-97de-f0cf9bc82975",
+      "8 Relay and electromagnet"
     ],
     [
-      "92279f92-e021-5637-8ba6-007810e39584",
-      "09   Relay and magnet"
-    ],
-    [
-      "c9be8ed7-71da-56ed-addc-51d652122e7c",
-      "10   Inspection record"
-    ],
-    [
-      "dfb4b9d9-5ff3-53a9-ba7d-e7cd157dfeaf",
-      "11   Wire list A - DC and SiK"
-    ],
-    [
-      "eb45805c-97f2-54d3-81c9-37afb282541d",
-      "12   Wire list B - PWM and RC"
+      "01932428-bedd-4254-9a99-433216d4defd",
+      "9 Verification status"
     ]
   ],
   "text_variables": {},
