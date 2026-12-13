@@ -66,20 +66,22 @@ takeoff()
 
 time.sleep(5)
 
-for target in targets:
+fly_to_target(0, 0, 0)
 
-    x,y,z = target # make sure z is negative for up, positive for down
+# for target in targets:
 
-    fly_to_target(x,y,z)
+#     x,y,z = target # make sure z is negative for up, positive for down
 
-    #descend_to_pickup_alt(x,y,PICKUP_ALT)
-    fly_to_target(x,y,PICKUP_ALT)
+#     fly_to_target(x,y,z)
 
-    toggle_magnet()
+#     #descend_to_pickup_alt(x,y,PICKUP_ALT)
+#     fly_to_target(x,y,PICKUP_ALT)
 
-    fly_to_dropzone()
+#     toggle_magnet()
 
-    toggle_magnet()
+#     fly_to_dropzone()
+
+#     toggle_magnet()
 
 
-return_and_land()
+# return_and_land()
