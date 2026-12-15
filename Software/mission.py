@@ -5,7 +5,7 @@ from pymavlink import mavutil
 master = mavutil.mavlink_connection('udpin:127.0.0.1:14550')
 master.wait_heartbeat()
 
-targets = [(2,2,-2), (4,4,-2)]
+targets = [(1,1,-1), (-1,-1,-1)]
 DROP_XYZ = (3,3,-2)
 PICKUP_ALT = -2
 MAGNET_PIN = 1
@@ -47,12 +47,12 @@ def toggle_magnet():
     magnet_state = not magnet_state
 
 # Takeoff command wrapper
-def takeoff():
+def takeoff(x):
     master.set_mode('GUIDED')
     master.mav.command_long_send(
         master.target_system, master.target_component,
         mavutil.mavlink.MAV_CMD_NAV_TAKEOFF,
-        0, 0, 0, 0, 0, 0, 0, 1.0  # Takeoff to 1.0 meter
+        0, 0, 0, 0, 0, 0, 0, x  # Takeoff to 1.0 meter
     )
 
 
@@ -62,11 +62,11 @@ def return_and_land():
 
 # Main routine
 
-takeoff()
+takeoff(1.0)
 
 time.sleep(5)
 
-fly_to_target(0, 0, 0)
+fly_to_target(0, 0, -1.5)
 
 # for target in targets:
 
