@@ -2,5 +2,5 @@
 
 Team Name: North Pole Penguins\
 Team Lead: Nadia Pavlov\
-Colors: green and white\
-Symbol: penguin 
+Colors: Green and White\
+Symbol: Penguin 
