@@ -1,0 +1,29 @@
+Resolved an issue where motors A and D started at low throttle,
+while motors B and C required significantly higher throttle.
+
+Root cause:
+The Hobbywing XRotor Pro 40A ESCs were entering their programming
+menu without successfully completing throttle endpoint calibration.
+
+Calibration procedure:
+- Removed all propellers and disconnected USB power.
+- Entered ArduPilot's simultaneous ESC calibration mode using
+  maximum throttle and a LiPo power cycle.
+- Identified the repeating ESC programming sequence:
+    2 beeps: Throttle calibration
+    3 beeps: DEO enabled
+    4 beeps: DEO disabled
+- Immediately lowered throttle to minimum within three seconds
+  of the two-beep sequence.
+- Allowed calibration to complete and power-cycled the drone
+  with throttle at minimum.
+
+Validation:
+- Confirmed synchronized startup across all four motors.
+- Verified consistent low-throttle motor response.
+
+Hardware:
+- Pixhawk 6C
+- Hobbywing XRotor Pro 40A ESCs
+- T-Motor AS2814 900KV motors
+- ArduPilot firmware
