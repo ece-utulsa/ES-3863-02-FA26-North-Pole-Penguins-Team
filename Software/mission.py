@@ -8,7 +8,7 @@ master.wait_heartbeat()
 targets = [(1,1,-1), (-1,-1,-1)]
 DROP_XYZ = (3,3,-2)
 PICKUP_ALT = -2
-MAGNET_PIN = 1
+MAGNET_PIN = 0
 magnet_state = False
 
 # Set local NED target, fly to position
@@ -42,9 +42,12 @@ def fly_to_dropzone():
 #    ...
 
 # Turn electromagnet on and off
-def toggle_magnet():
-    master.set_relay(MAGNET_PIN, not magnet_state)
-    magnet_state = not magnet_state
+def magnet_on():
+    master.set_relay(MAGNET_PIN, 1)
+
+    # Turn electromagnet on and off
+def magnet_off():
+    master.set_relay(MAGNET_PIN, 0)
 
 # Takeoff command wrapper
 def takeoff(x):
@@ -62,11 +65,18 @@ def return_and_land():
 
 # Main routine
 
-takeoff(1.0)
+magnet_on()
 
-time.sleep(5)
+input('bruh')
+# time.sleep(5)
 
-fly_to_target(0, 0, -1.5)
+magnet_off()
+
+# takeoff(1.0)
+
+# time.sleep(5)
+
+# fly_to_target(0, 0, -0.1)
 
 # for target in targets:
 

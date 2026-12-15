@@ -1,4 +1,4 @@
-# Quad Build Log
+cd # Quad Build Log
 
 Pixhawk 6C running ArduCopter 4.7.1, configured in Mission Planner. Four Hobbywing XRotor Pro 40A ESCs driving T-Motor AS2814 900KV long-shaft motors with Yunatech 9" props on a 4S 5200 mAh LiPo. Power distribution through a Matek PDB-HEX, with a Holybro PM02 supplying the flight controller. FrSky X8R receiver and Taranis Q X7 transmitter. No GPS; OptiTrack is planned for positioning. All-up weight is 1.5 kg.
 
@@ -87,6 +87,19 @@ Related: `motor-spin-troubleshooting.md`
 - Set up a simple guided mission where it should've just gone up 2 meters, but it went up uncontrollabely until we switched to manual and rescued it. Error message was: ```AP: Terrain: clamping offset -239 to -30``` 
 - We did not tighten the props again, so when we tried to fly it manually it crashed.
 - Apparently the drone thought its origin altitude is 239m.
+
+### Dec 14: It is now a penguin!
+- Had to replace ESC for motor B
+- Added penguin face
+- WE HAVE HOVERED AUTONOMOUSLY
+- Drone can fly autonomously to locations based on optitrack
+- To pick up fish: put on cups so magnet can reach, two fish, then scary magnet, repeat
+- Figured out ESC calibration issue
+- Targets are marked on field
+- Learned that it is dangerous to change from guided to stabilize/althold if throttle is at 0 (drone falls straight down)
+- To do:
+    - Code final mission with all targets (should be easier now that we understand coordinate system)
+    - Test magnet lifting while flying
 
 ## Current configuration
 
