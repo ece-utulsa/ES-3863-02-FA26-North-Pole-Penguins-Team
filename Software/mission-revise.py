@@ -1,3 +1,4 @@
+import math
 import time
 from pymavlink import mavutil
 
@@ -13,8 +14,8 @@ cluster_negY = [(-0.02,-5.48,2.68),(0,-4.52,2.69),(-0.01,-3.54,2.65),(0.02,-2.52
 # Y for drone means Z for optitrack
 
 START_XY = (-2,-2)
-DROP_XYZ = (0,0,1.0)
-CRUISE_ALT = 1.0
+DROP_XYZ = (0,0,1.25)
+CRUISE_ALT = 1.5
 RELAY = 0
 
 # Set local NED target, fly to position
@@ -44,10 +45,8 @@ def fly_to_target(x,y,z):
 def fly_to_dropzone():
     x,y,z = DROP_XYZ
     fly_to_target(x,y,z)
+    wait_until_reached(x,y,z)
 
-# Descend to altitude for picking up payload
-#def descend_to_pickup_alt():
-#    ...
 
 def set_magnet(state):
     master.set_relay(RELAY, state)
@@ -67,8 +66,62 @@ def takeoff():
 def return_and_land():
     x,y=START_XY
     fly_to_target(x,y,CRUISE_ALT)
-    time.sleep(5)
+    wait_until_reached(x,y,CRUISE_ALT)
     master.set_mode('LAND')
+
+def wait_until_reached(
+    target_x,
+    target_y,
+    target_z,
+    horizontal_tolerance=0.08,
+    vertical_tolerance=0.08,
+    max_velocity=0.3,
+    stable_readings=3,
+    timeout=20
+):
+    start = time.monotonic()
+    stable_count = 0
+    while time.monotonic() - start < timeout:
+        msg = master.recv_match(
+            type='LOCAL_POSITION_NED',
+            blocking=True,
+            timeout=1
+        )
+        if msg is None:
+            continue
+
+        # Position error
+        dx = target_x - msg.x
+        dy = target_y - msg.y
+        dz = target_z - msg.z
+        horizontal_error = math.sqrt(dx**2 + dy**2)
+        vertical_error = abs(dz)
+
+        # Actual velocity
+        speed = math.sqrt(
+            msg.vx**2 +
+            msg.vy**2 +
+            msg.vz**2
+        )
+        print(
+            f"H Error: {horizontal_error:.2f}m | "
+            f"V Error: {vertical_error:.2f}m | "
+            f"Speed: {speed:.2f}m/s"
+        )
+        # Check arrival and settling
+        if (
+            horizontal_error <= horizontal_tolerance
+            and vertical_error <= vertical_tolerance
+            and speed <= max_velocity
+        ):
+            stable_count += 1
+        else:
+            stable_count = 0
+        if stable_count >= stable_readings:
+            print("Waypoint reached and stabilized!")
+            return True
+    print("Waypoint timeout!")
+    return False
 
 # Main routine
 
@@ -86,18 +139,18 @@ for cluster in clusters:
         x,y,z = target # make sure z is negative for up, positive for down
 
         fly_to_target(x,y,CRUISE_ALT)
-        time.sleep(5)
+        wait_until_reached(x,y,CRUISE_ALT)
 
-        fly_to_target(x,y,z)
-        time.sleep(5)
+        fly_to_target(x,y,z-0.13)
+        wait_until_reached(x,y,z-0.13)
+        time.sleep(1)
 
         fly_to_target(x,y,CRUISE_ALT)
-        time.sleep(5)
+        wait_until_reached(x,y,CRUISE_ALT)
     
-    # fly_to_dropzone()
-    time.sleep(5)
+    fly_to_dropzone()
 
-    # set_magnet(0)
+    set_magnet(0)
     time.sleep(2)
 
 
