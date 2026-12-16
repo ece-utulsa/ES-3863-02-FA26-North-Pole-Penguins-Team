@@ -101,6 +101,12 @@ Related: `motor-spin-troubleshooting.md`
     - Code final mission with all targets (should be easier now that we understand coordinate system)
     - Test magnet lifting while flying
 
+### Dec 15: We have autonomy!
+- We collected 500 points - picked up 5 payloads and dropped them in the system
+- Use mission-revise.py to run the competition mission
+- Switched lifting mechanism to magnet hanging on fishing line - strong enough to hold on, but heavy enough to fall when EM is turned off
+- Trickiest parts are recalibrating the ESCs periodically, and understanding the coordinate system, which is different in every software (Motive, MAVProxy, etc.)
+
 ## Current configuration
 
 ### Wiring
