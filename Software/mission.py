@@ -60,23 +60,33 @@ def takeoff(x):
 
 
 # Return to GPS global origin
-def return_and_land():
-    master.set_mode_rtl()
+def land():
+    master.set_mode('LAND')
 
 # Main routine
 
-magnet_on()
+# magnet_on()
 
-input('bruh')
+# input('bruh')
+# # time.sleep(5)
+
+# magnet_off()
+
+takeoff(1.0)
+
+time.sleep(5)
+
+fly_to_target(-2.0, -2.0, 1.0)
+time.sleep(10)
+
+# fly_to_target(2.0, -2.0, 1.0)
 # time.sleep(5)
 
-magnet_off()
-
-# takeoff(1.0)
-
+# fly_to_target(2.0, -3.0, 1.0)
 # time.sleep(5)
 
-# fly_to_target(0, 0, -0.1)
+land()
+
 
 # for target in targets:
 

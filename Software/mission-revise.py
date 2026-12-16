@@ -5,16 +5,17 @@ from pymavlink import mavutil
 master = mavutil.mavlink_connection('udpin:127.0.0.1:14550')
 master.wait_heartbeat()
 
-cluster_posX = [(1.5,0,A), (2.5,0,A), (3.5,0,A), (4.5,0,A), (5.5,0,A)]
-cluster_negX = [(-1.5,0,A), (-2.5,0,A), (-3.5,0,A), (-4.5,0,A), (-5.5,0,A)]
-cluster_posZ = [(0,1.5,A), (0,2.5,A), (0,3.5,A), (0,4.5,A), (0,5.5,A)]
-cluster_negZ = [(0,-1.5,A), (0,-2.5,A), (0,-3.5,A), (0,-4.5,A), (0,-5.5,A)]
+cluster_posX = [(4.5,-0.06,2.77), (3.52,-0.06,2.78), (2.47,0,2.77), (1.5,-0.2,2.75)]
+cluster_negX = [(-4.5,0.03,2.76),(-3.51,0.02,2.77),(-2.53,0.04,2.78),(-1.5,0.04,2.77)]
+cluster_posY = [(0.02,6.52,2.93),(0.01,5.53,2.8),(0.03,4.54,2.88),(0.03,3.51,2.84),(0.04,2.52,2.82),(0.04,1.5,2.79)]
+cluster_negY = [(-0.02,-5.48,2.68),(0,-4.52,2.69),(-0.01,-3.54,2.65),(0.02,-2.52,2.69),(0,-1.46,2.68)]
+
+# Y for drone means Z for optitrack
 
 START_XY = (-2,-2)
-DROP_XYZ = (0,0,0)
-PICKUP_ALT = 1
-CRUISE_ALT = 0
-RELAY = 1
+DROP_XYZ = (0,0,1.0)
+CRUISE_ALT = 1.0
+RELAY = 0
 
 # Set local NED target, fly to position
 def fly_to_target(x,y,z):
@@ -65,7 +66,7 @@ def takeoff():
 # Return to GPS global origin
 def return_and_land():
     x,y=START_XY
-    fly_to_target(x,y,0)
+    fly_to_target(x,y,CRUISE_ALT)
     time.sleep(5)
     master.set_mode('LAND')
 
@@ -75,14 +76,13 @@ takeoff()
 
 time.sleep(5)
 
-clusters = [cluster_negZ, cluster_posZ, cluster_negX, cluster_posX]
+clusters = [cluster_negY]
 
 for cluster in clusters:
 
     set_magnet(1)
 
     for target in cluster:
-
         x,y,z = target # make sure z is negative for up, positive for down
 
         fly_to_target(x,y,CRUISE_ALT)
@@ -94,11 +94,11 @@ for cluster in clusters:
         fly_to_target(x,y,CRUISE_ALT)
         time.sleep(5)
     
-    fly_to_dropzone()
+    # fly_to_dropzone()
     time.sleep(5)
 
-    set_magnet(0)
-    time.sleep(1)
+    # set_magnet(0)
+    time.sleep(2)
 
 
 return_and_land()
