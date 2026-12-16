@@ -21,12 +21,17 @@ cluster_10 = [(0.0, -1.49, -4.0), (0.0, -1.52, -3.503), (0.0, -1.537, -2.0),
               (0.0, -1.579, 1.00), (0.0, -1.621, 1.999), (0.0, -1.647, 2.999), 
               (0.0, -1.656, 3.501), (0.0, -1.679, 4.5), (0.0, -1.707, 5.50)]
 
+z_10= [2.54, 2.55, 2.578, 2.598, 2.61, 2.638, 2.656, 2.69, 2.7, 2.73]
+z_20 = [2.54, 2.523, 2.55, 2.578, 2.578, 2.574, 2.598, 2.60, 2.61, 2.623, 2.638, 2.650, 2.656, 2.67, 2.69, 2.695, 2.7, 2.72, 2.73, 2.75]
+
 # Y for drone means Z for optitrack
 
 START_XY = (-2,-2)
-DROP_XYZ = (0,0,1.25)
+DROP_XYZ = (0,0,1.25) # at origin, for x-config
 CRUISE_ALT = 1.5
 RELAY = 0
+
+TARGET_XWY = (0, 6.25, 2.35) # at the end of the pool, for line config
 
 # Set local NED target, fly to position
 def fly_to_target(x,y,z):
@@ -53,7 +58,7 @@ def fly_to_target(x,y,z):
 
 # Fly to target using DROP_XYZ
 def fly_to_dropzone():
-    x,y,z = DROP_XYZ
+    x,y,z = TARGET_XWY
     fly_to_target(x,y,z)
     wait_until_reached(x,y,z)
 
@@ -146,7 +151,8 @@ for cluster in clusters:
     set_magnet(1)
 
     for target in cluster:
-        x,y,z = target # make sure z is negative for up, positive for down
+        x,z,y = target # make sure z is negative for up, positive for down
+        y=-y
 
         fly_to_target(x,y,CRUISE_ALT)
         wait_until_reached(x,y,CRUISE_ALT)
@@ -165,3 +171,7 @@ for cluster in clusters:
 
 
 return_and_land()
+
+
+# all_z = [2.54, 2.523, 2.55, 2.578, 2.578, 2.574, 2.598, 2.60, 2.61, 2.623, 2.638, 2.650, 2.656, 2.67, 2.69, 2.695, 2.7, 2.72, 2.73, 2.75]
+# 2.35
