@@ -119,6 +119,14 @@ Related: `motor-spin-troubleshooting.md`
 - Switched lifting mechanism to magnet hanging on fishing line - strong enough to hold on, but heavy enough to fall when EM is turned off
 - Trickiest parts are recalibrating the ESCs periodically, and understanding the coordinate system, which is different in every software (Motive, MAVProxy, etc.)
 
+### Dec 16: We got 1900 points!
+- 4 official runs:
+    - Run one got 8 out of 10 in center ring
+    - Run two got 17 out of 20 in center ring
+    - Run three got 19 out of 20 in center ring (best round)
+    - Run four got 19 out of 20 in second ring
+- Final strategy was magnets hanging from string, lining them up in straight line and ending at the target
+
 ## Current configuration
 
 ### Wiring
