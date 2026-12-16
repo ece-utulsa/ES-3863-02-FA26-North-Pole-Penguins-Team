@@ -6,6 +6,18 @@ Related: `motor-spin-troubleshooting.md`
 
 ## Timeline
 
+# August 31: mostly researh
+- Nick set up Raspberry Pi wifi
+- Andrew made marker holder in FreeCAD
+- Ethan researched setting up PixHawk and motors
+- Nadia research setting up accelerometer/gyroscope with Raspberry Pi, working with PixHawk
+
+### September 6: starting to build
+- Nick measured all components to start modelling
+- Nadia modelled base plate
+- Ethan and Andrew went to pool for supplies to get the flight controller working, the flight controller did end up working and we got extra supplies such as Li-po's, extra raspberry pi, and raspberry pi camera
+- We have an issue with the PDB connectors needing to be directly soldered which is not gonna work, so we may need a new PDB that has connectors we can find, the pool does have another PDB and connectors are there so that could be a substitute if not we need to hard solder or buy a new PDB and connectors. 
+
 ### Oct 12: ESC calibration and no-signal tone
 - ESC calibration through Mission Planner produced a slow repeating tone (about 1 Hz) from the ESCs, indicating no valid throttle signal.
 - Firmware target was `Pixhawk6C-bdshot`, which is for bidirectional DShot ESCs. Reflashed to `Pixhawk6C`.
