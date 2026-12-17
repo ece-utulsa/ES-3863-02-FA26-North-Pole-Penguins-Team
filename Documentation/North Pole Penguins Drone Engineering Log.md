@@ -142,36 +142,3 @@ The Dec 15 rows come from the `mav.parm` diff in commit “moving towards autono
 | Straight line of 20 payloads, one pass, one drop at the target | Clusters or an X pattern with a drop per trip | Fewest transits to the moving platform. Rules allow several payloads per trip. Gave 19/20 center-ring hits. |
 | Slow waypoint speed (0.27 m/s) | Default 10 m/s | Precision over speed in a small indoor volume; reduces overshoot at pickups. |
 | Foul avoidance: slow down and hold | Repulsive field | The foul goes to the faster drone, so pushing away could add relative speed. |
-
-## Personal contributions
-
-The team split the work by subsystem: Nadia led autonomy and integration, Nick did the airframe, Andrew did mounts and wiring schematics, Ethan did flight controller setup and documentation, and Sam helped with mission software. The table is built from git authorship and the names credited in the build log. Commit counts measure uploads, not effort: web uploads make one commit per file.
-
-| Member | Commits | Main contributions |
-| --- | --- | --- |
-| Nadia Pavlov (team lead) | 78 | Autonomy: MAVProxy and OptiTrack bring-up, `mission-revise.py`, `mission-10.py`, `mission-20.py`, straight-line payload strategy, Dec 15 parameter set. Electromagnet control path and relay parameters; working Dec 7. Build log Nov to Dec. Tester legs, stand-offs, penguin face and feet, fish payload, prop-orientation chart. |
-| Nick Boeck | 70 | Airframe in FreeCAD: octagon plates, prop arms (V3 to V4), top shell, legs, electromagnet holder, dropping mechanism. Component dimensions and marker properties. ESC calibration fix (E7). Mechanical motor repair (Dec 12). Raspberry Pi Wi-Fi. |
-| Andrew Bryson | 33 | OptiTrack marker holder (M4). PDB, PWM breakout, ESC and radio mounts; M3 heat-set inserts; baseboard spacing for the LiPo. KiCad wiring diagram v2 to v4 with status sheet, the base for the formal Rev A to G drawing. Pool supply run (Sep 6). |
-| Ethan | 17 | Flight controller and radio setup, Oct 12 to 13 (see below). Revised Andrew’s KiCad wiring diagram into formal drawing Rev A to G; verification checklist. Manuals and reference documents. |
-| Sam | 3 | OptiTrack troubleshooting guide, mission concept, first `mission.py`, `wait_until_reached()` and `monitor_pos.py`. Telemetry baud upgrade with Nadia (Dec 11). |
-
-### Ethan: Contributions
-
-| Date | Contribution or choice |
-| --- | --- |
-| Sep 3 | Added the Pixhawk standards: Autopilot Bus (DS-010), Payload Bus (DS-014), v6C (DS-018). |
-| Sep 3 | Design review against the rules page. Choices adopted: no CAN bus (PWM ESC wiring is enough); several payloads per trip after confirming the rule allows it; target the center ring; slow-down-and-hold foul avoidance, because the foul goes to the faster drone. |
-| Sep 6 | Pool trip with Andrew; got the flight controller working; collected LiPos, Pi and camera. |
-| Oct 7-8 | Added the XRotor Pro and XRotor 4-in-1 ESC manuals, the OSHA electrical safety manual, and the QGroundControl guide. |
-| Oct 12 | Read the Mission Planner title bar (`Pixhawk6C-bdshot`) and reflashed `Pixhawk6C`; set `BRD_SAFETY_DEFLT 0`; fixed motor 1 at the breakout; SD card; PM02 battery monitor. Fixes E2, E3, E4. |
-| Oct 13 | Radio setup: Q X7 Mode 2, X8R D16 SBUS, no-pulse failsafe. Two-stage arm switch built from logical switches L1 and L2. |
-| Oct 13 | Overcurrent root cause (PM02 leads rated 30 A cont.). Chose the Matek PDB-HEX (140 A) for motor current; set `MOT_BAT_CURR_MAX 55` and `FS_CRASH_CHECK 1`. E5 remains open because the PM02 stayed in series. |
-| Oct 13 | Propulsion and frame review: kept 9 in props, needs a 500 mm-class frame, 15 to 18 min hover estimate. OptiTrack pose-bridge plan. |
-| Nov 3 | Wrote the 8-section motor spin-up troubleshooting procedure with Mission Planner and QGC paths. |
-| Nov 3 | Recorded the current wiring, key parameter table, arming logic and to-do list. |
-| Nov 10-13 | Analyzed the DataFlash logs and video of the flip on takeoff. Hypothesis: RC throttle channel mapping (`RCMAP_THROTTLE`), with props and motor direction ruled out. The hypothesis was wrong. The cause was motor order, spin direction and props (E6); fixing those gave the first good flight on Nov 16. `RCMAP_THROTTLE` stayed at 1 in the final file. |
-| Dec 7 | Assisted Nadia with basic troubleshooting of the electromagnet. Nadia planned the control path (relay on FMU GPIO, `RELAY1_*` parameters) and set the parameters; the magnet worked on Dec 7. Same day, diagnosed VisOdom not healthy as missing `VISION_POSITION_ESTIMATE` (E8). |
-| Dec 14 | Revised Andrew’s KiCad wiring diagram (v2 to v4) into formal drawing 3863-01-0001, Rev A to G, 3 sheets. The revision flagged three issues: PM02 in series in the battery path; PM02 on POWER2 while `BATT_VOLT_PIN 8` and `BATT_CURR_PIN 4` read POWER1; and diode D3 polarity. None is recorded as resolved. The build log does not mention them, and the final `mav.parm` still reads POWER1. The series connection was confirmed on Dec 17. |
-| Dec 14 | 19-point aircraft verification checklist (power, motors, payload, radios, records). |
-| Dec 14 | Added the Q X7 manuals (EN) and updated the README (team name and colors). |
-| Dec 17 | Documentation compendium and this engineering log. |
